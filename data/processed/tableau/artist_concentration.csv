@@ -1,0 +1,2208 @@
+artist_rank,artist_name,minutes_listened,cumulative_pct_of_total
+1,Black Rebel Motorcycle Club,2146.0,9.4
+2,Daft Punk,827.1,13.0
+3,The Cure,750.9,16.3
+4,The Killers,508.8,18.5
+5,Wolfmother,468.7,20.6
+6,Nirvana,414.2,22.4
+7,Muse,406.8,24.2
+8,Purity Ring,376.3,25.8
+9,AC/DC,360.6,27.4
+10,Beach House,358.3,29.0
+11,Foster The People,313.7,30.3
+12,Tame Impala,306.6,31.7
+13,M83,303.3,33.0
+14,Bloc Party,299.1,34.3
+15,Kaiser Chiefs,294.6,35.6
+16,Yeah Yeah Yeahs,253.0,36.7
+17,Roosevelt,202.8,37.6
+18,Cut Copy,183.7,38.4
+19,Washed Out,173.2,39.2
+20,Ellie Goulding,167.1,39.9
+21,Lorde,163.7,40.6
+22,The Naked And Famous,160.6,41.3
+23,Peter Bjorn and John,160.3,42.0
+24,Michael Jackson,157.6,42.7
+25,Miami Horror,157.3,43.4
+26,Portugal. The Man,154.4,44.1
+27,Camille,153.8,44.7
+28,Red Hot Chili Peppers,150.0,45.4
+29,Stromae,144.8,46.0
+30,John Williams,141.2,46.7
+31,STRFKR,139.8,47.3
+32,Pearl Jam,137.9,47.9
+33,Vampire Weekend,135.6,48.5
+34,Kings of Leon,132.6,49.0
+35,Sigur Rós,130.4,49.6
+36,Arcade Fire,124.0,50.2
+37,Thompson Twins,122.1,50.7
+38,Lynyrd Skynyrd,122.1,51.2
+39,L'Impératrice,119.6,51.7
+40,The Beatles,119.5,52.3
+41,Talking Heads,119.4,52.8
+42,Clea Vincent,118.1,53.3
+43,Joan Jett & the Blackhearts,117.6,53.8
+44,MGMT,116.4,54.3
+45,Phoenix,115.0,54.8
+46,Smash Mouth,114.4,55.3
+47,Boston,112.7,55.8
+48,The Hives,111.8,56.3
+49,The Strokes,111.6,56.8
+50,Staind,110.6,57.3
+51,Interpol,106.2,57.8
+52,Billy Idol,106.1,58.2
+53,The White Stripes,102.1,58.7
+54,Jungle,99.8,59.1
+55,Randy Newman,99.3,59.5
+56,The Beach Boys,97.7,60.0
+57,Gorillaz,96.9,60.4
+58,New Order,95.6,60.8
+59,ODESZA,94.0,61.2
+60,Duran Duran,92.6,61.6
+61,OneRepublic,90.8,62.0
+62,Franz Ferdinand,90.1,62.4
+63,Animal Collective,86.5,62.8
+64,Passion Pit,85.5,63.2
+65,Green Day,80.1,63.5
+66,Foo Fighters,79.9,63.9
+67,Rage Against The Machine,79.5,64.2
+68,Coldplay,77.3,64.6
+69,Coconut Records,72.5,64.9
+70,Aerosmith,71.1,65.2
+71,Jet,70.3,65.5
+72,Cyndi Lauper,70.1,65.8
+73,Sheryl Crow,69.0,66.1
+74,Metric,68.7,66.4
+75,Blackway,67.3,66.7
+76,Slipknot,66.3,67.0
+77,USHER,65.9,67.3
+78,Arctic Monkeys,65.6,67.6
+79,Twenty One Pilots,65.6,67.9
+80,Danny Elfman,62.0,68.1
+81,The Cult,60.4,68.4
+82,Sonic Youth,59.6,68.7
+83,Mark Keali'i Ho'omalu,58.7,68.9
+84,JAŸ-Z,58.1,69.2
+85,Ben Folds,57.8,69.4
+86,Journey,57.4,69.7
+87,Tears For Fears,56.7,69.9
+88,Hans Zimmer,56.7,70.2
+89,Nicki Minaj,56.0,70.4
+90,Starship,56.0,70.7
+91,Good Charlotte,55.1,70.9
+92,CeeLo Green,54.1,71.1
+93,Van Halen,53.8,71.4
+94,Dayglow,53.6,71.6
+95,System Of A Down,52.4,71.8
+96,U2,51.1,72.1
+97,Jerry Goldsmith,50.6,72.3
+98,Silversun Pickups,50.4,72.5
+99,Neon Trees,49.8,72.7
+100,The Temper Trap,49.0,72.9
+101,Ludwig Göransson,48.9,73.1
+102,Harold Faltermeyer,48.6,73.4
+103,Weezer,47.8,73.6
+104,Band of Horses,47.1,73.8
+105,Modjo,46.8,74.0
+106,Broken Bells,46.8,74.2
+107,Orchestral Manoeuvres In The Dark,46.7,74.4
+108,Phil Collins,46.4,74.6
+109,Elvis Presley,45.7,74.8
+110,Ramones,45.7,75.0
+111,A Flock Of Seagulls,45.6,75.2
+112,Michael Giacchino,45.2,75.4
+113,Swedish House Mafia,44.9,75.6
+114,Taylor Swift,44.3,75.8
+115,Rick Astley,44.2,76.0
+116,Shakira,43.8,76.2
+117,Brian Tyler,43.2,76.4
+118,blink-182,42.8,76.5
+119,Rush,42.6,76.7
+120,The Weeknd,42.1,76.9
+121,Pat Benatar,42.1,77.1
+122,Coolio,42.1,77.3
+123,When In Rome,41.9,77.5
+124,Vance Joy,41.8,77.6
+125,Simple Minds,40.3,77.8
+126,Miley Cyrus,39.9,78.0
+127,Ariana Grande,39.7,78.2
+128,Vulfpeck,39.5,78.3
+129,Jakob Welik,39.2,78.5
+130,Technotronic,39.1,78.7
+131,M. Pokora,38.9,78.9
+132,Clams Casino,38.8,79.0
+133,Hoobastank,38.6,79.2
+134,The Who,38.1,79.4
+135,Dishwalla,38.0,79.5
+136,The Postal Service,37.6,79.7
+137,My Chemical Romance,37.2,79.9
+138,A Flock of Seagulls - Tribute,37.2,80.0
+139,Oasis,37.2,80.2
+140,Wham!,36.5,80.3
+141,Die Toten Hosen,36.1,80.5
+142,Lady Gaga,35.8,80.7
+143,Tevin Campbell,35.4,80.8
+144,The Smashing Pumpkins,32.9,81.0
+145,Cage The Elephant,32.3,81.1
+146,Empire Of The Sun,32.2,81.2
+147,Bad Bunny,32.0,81.4
+148,Capital Cities,31.2,81.5
+149,Rascal Flatts,28.9,81.6
+150,Black Sabbath,28.8,81.8
+151,Laura Shigihara,28.8,81.9
+152,Lipps Inc.,28.5,82.0
+153,Broken Social Scene,28.4,82.1
+154,Guns N' Roses,28.1,82.3
+155,Quad City DJ's,28.0,82.4
+156,Third Eye Blind,27.8,82.5
+157,The Smiths,27.5,82.6
+158,Chris Cornell,27.3,82.7
+159,Shout Out Louds,27.1,82.9
+160,Limp Bizkit,27.0,83.0
+161,PSY,26.7,83.1
+162,Tom Petty,26.7,83.2
+163,Mister Loco,26.3,83.3
+164,Goth Babe,25.8,83.4
+165,Afroman,25.7,83.6
+166,Modern English,25.6,83.7
+167,Bikini Kill,25.5,83.8
+168,Katy Perry,25.4,83.9
+169,Village People,25.4,84.0
+170,Vanilla Ice,25.2,84.1
+171,The Shins,25.1,84.2
+172,Rihanna,25.0,84.3
+173,Katrina & The Waves,25.0,84.4
+174,Queens of the Stone Age,25.0,84.6
+175,Heart,24.8,84.7
+176,Miike Snow,24.8,84.8
+177,Lee Greenwood,24.5,84.9
+178,Drake,24.3,85.0
+179,Justin Hurwitz,24.3,85.1
+180,Justin Bieber,23.7,85.2
+181,Jimmy Eat World,23.7,85.3
+182,Buzzhorn,23.7,85.4
+183,Justice,23.4,85.5
+184,Glass Animals,23.3,85.6
+185,Generation X,23.2,85.7
+186,Bob Dylan,23.2,85.8
+187,Harry Gregson-Williams,23.0,85.9
+188,Barenaked Ladies,22.9,86.0
+189,Metallica,22.7,86.1
+190,Sia,22.5,86.2
+191,Neon Indian,22.4,86.3
+192,Angels & Airwaves,22.2,86.4
+193,Linkin Park,22.2,86.5
+194,Bee Gees,21.5,86.6
+195,Julian Casablancas,21.3,86.7
+196,WALK THE MOON,20.0,86.8
+197,Run–D.M.C.,19.5,86.9
+198,Meltt,19.5,86.9
+199,The Human League,19.2,87.0
+200,Joe Hisaishi,19.1,87.1
+201,St. Lucia,18.9,87.2
+202,The Police,18.9,87.3
+203,Semisonic,18.6,87.4
+204,Beastie Boys,18.5,87.4
+205,Eminem,18.3,87.5
+206,Radiohead,18.3,87.6
+207,Cheap Trick,18.3,87.7
+208,Phantogram,18.2,87.8
+209,Beck,18.1,87.8
+210,Bush,18.1,87.9
+211,Bon Jovi,18.0,88.0
+212,The Presidents Of The United States Of America,17.9,88.1
+213,AFI,17.8,88.2
+214,TRUSTcompany,17.8,88.2
+215,LCD Soundsystem,17.5,88.3
+216,Disturbed,17.4,88.4
+217,Matchbook Romance,17.1,88.5
+218,John Lennon,17.1,88.5
+219,New Constellations,16.9,88.6
+220,Hot Action Cop,16.9,88.7
+221,Avicii,16.8,88.8
+222,DEVO,16.6,88.8
+223,White Rabbits,16.5,88.9
+224,Pulse Ultra,16.3,89.0
+225,AWOLNATION,16.3,89.0
+226,Jean Tonique,15.9,89.1
+227,Depeche Mode,15.9,89.2
+228,Mötley Crüe,15.8,89.3
+229,6gig,15.8,89.3
+230,Florence + The Machine,15.7,89.4
+231,Santigold,15.5,89.5
+232,Tourist,15.5,89.5
+233,Crazy Frog,15.5,89.6
+234,No Vacancy,15.4,89.7
+235,Klaxons,15.2,89.7
+236,Flume,15.0,89.8
+237,Céline Dion,14.7,89.9
+238,Ted Nugent,14.7,89.9
+239,Grizzly Bear,14.6,90.0
+240,Artists for Haiti,14.6,90.0
+241,Peter Gabriel,14.6,90.1
+242,Vengaboys,14.4,90.2
+243,Kenny Loggins,14.2,90.2
+244,Pharrell Williams,14.1,90.3
+245,Eagles,14.1,90.4
+246,Jack Johnson,14.0,90.4
+247,JR JR,13.9,90.5
+248,James Blake,13.8,90.5
+249,After The Fire,13.8,90.6
+250,Vangelis,13.7,90.7
+251,The Jackson 5,13.5,90.7
+252,TV On The Radio,13.3,90.8
+253,ABBA,13.2,90.8
+254,Spoon,13.1,90.9
+255,KC & The Sunshine Band,13.1,91.0
+256,Julian Nott,12.9,91.0
+257,Snow Patrol,12.9,91.1
+258,Franc Moody,12.9,91.1
+259,Men Without Hats,12.8,91.2
+260,Survivor,12.8,91.2
+261,Counting Crows,12.8,91.3
+262,Goldfinger,12.7,91.3
+263,La La Land Cast,12.6,91.4
+264,Sam & Dave,12.6,91.5
+265,Tenacious D,12.3,91.5
+266,Home,12.3,91.6
+267,YoSoyMatt,11.9,91.6
+268,Huey Lewis & The News,11.9,91.7
+269,Marvin Gaye,11.7,91.7
+270,Nicholas Britell,11.6,91.8
+271,Ra,11.6,91.8
+272,3against1,11.6,91.9
+273,Kygo,11.5,91.9
+274,The Chainsmokers,11.5,92.0
+275,Mariya Takeuchi,11.4,92.0
+276,Estelle,11.4,92.1
+277,Haddaway,11.2,92.1
+278,Dead Or Alive,11.1,92.2
+279,Imagine Dragons,11.0,92.2
+280,Eiffel 65,11.0,92.3
+281,Boney M.,10.8,92.3
+282,Holiday Celebration Troupe,10.8,92.4
+283,The Clash,10.7,92.4
+284,Dead Kennedys,10.7,92.5
+285,Kanye West,10.6,92.5
+286,Stars,10.6,92.5
+287,Louis Prima,10.6,92.6
+288,Evangelos Papathanassiou,10.5,92.6
+289,Ben L'Oncle Soul,10.4,92.7
+290,The Church,10.3,92.7
+291,Stephanie Beatriz,10.3,92.8
+292,TAL,10.1,92.8
+293,Philip Glass,9.8,92.9
+294,A Touch Of Class,9.7,92.9
+295,Moby,9.7,92.9
+296,Édith Piaf,9.5,93.0
+297,Com Truise,9.5,93.0
+298,Jimi Hendrix,9.4,93.1
+299,Electric Guest,9.4,93.1
+300,Panic! At The Disco,9.3,93.2
+301,Welshly Arms,9.1,93.2
+302,Stardust,8.9,93.2
+303,Queen,8.9,93.3
+304,Joe Dassin,8.9,93.3
+305,Errortype 11,8.8,93.3
+306,Wiz Khalifa,8.7,93.4
+307,Eels,8.7,93.4
+308,Kavinsky,8.7,93.5
+309,Daler Mehndi,8.6,93.5
+310,Steven Sharp Nelson,8.5,93.5
+311,Revers Gagnant,8.4,93.6
+312,Of Monsters and Men,8.4,93.6
+313,KALEO,8.3,93.6
+314,Clint Mansell,8.3,93.7
+315,Paul Mauriat,8.2,93.7
+316,School of Rock Cast,8.0,93.8
+317,R. Kelly,8.0,93.8
+318,Wings,7.9,93.8
+319,Relient K,7.9,93.9
+320,will.i.am,7.8,93.9
+321,Ennio Morricone,7.8,93.9
+322,Styx,7.7,94.0
+323,Maroon 5,7.7,94.0
+324,Austin Butler,7.7,94.0
+325,Sophie Ellis-Bextor,7.7,94.1
+326,Location Location,7.5,94.1
+327,The Psychedelic Furs,7.5,94.1
+328,Kid Francescoli,7.5,94.2
+329,Yumi Arai,7.3,94.2
+330,The Tabernacle Choir at Temple Square,7.3,94.2
+331,Hot Hot Heat,7.2,94.3
+332,Naked Eyes,7.2,94.3
+333,Fireboy DML,7.1,94.3
+334,Stevie Nicks,7.0,94.4
+335,The Disneyland Children's Chorus,7.0,94.4
+336,Billie Eilish,6.9,94.4
+337,Jeremy Camp,6.9,94.4
+338,Paramore,6.9,94.5
+339,Tokyo Police Club,6.9,94.5
+340,Corey Hart,6.9,94.5
+341,David Guetta,6.8,94.6
+342,Limahl,6.8,94.6
+343,The Alan Parsons Project,6.7,94.6
+344,Cold War Kids,6.7,94.7
+345,Carmen Twillie,6.7,94.7
+346,Class Actress,6.6,94.7
+347,The Fixx,6.6,94.7
+348,Kx5,6.6,94.8
+349,Rednex,6.6,94.8
+350,Ozzy Osbourne,6.3,94.8
+351,Nena,6.2,94.9
+352,Kansas,6.2,94.9
+353,George Michael,6.2,94.9
+354,The Lonely Island,6.2,94.9
+355,The Chords,6.1,95.0
+356,Priestess,6.1,95.0
+357,Pokémon,6.1,95.0
+358,Editors,6.1,95.0
+359,Indila,6.0,95.1
+360,Blur,6.0,95.1
+361,Miel De Montagne,5.9,95.1
+362,Eric Carmen,5.9,95.1
+363,Blue Öyster Cult,5.9,95.2
+364,Kasabian,5.9,95.2
+365,Dr. Dre,5.9,95.2
+366,Charles Aznavour,5.9,95.2
+367,Miki Matsubara,5.8,95.3
+368,Geek Music,5.8,95.3
+369,Alvvays,5.7,95.3
+370,Alice In Chains,5.7,95.3
+371,Eric Prydz,5.7,95.4
+372,The xx,5.7,95.4
+373,Frankie Ruiz,5.7,95.4
+374,AGAV,5.6,95.4
+375,The Bucketheads,5.5,95.5
+376,Gummibär,5.5,95.5
+377,Korn,5.5,95.5
+378,The Middle East,5.5,95.5
+379,Tiga,5.4,95.6
+380,French 79,5.4,95.6
+381,Fuel,5.3,95.6
+382,The Hit Crew,5.3,95.6
+383,Steely Dan,5.2,95.7
+384,Howie Day,5.2,95.7
+385,Kid Cudi,5.2,95.7
+386,Reel Big Fish,5.2,95.7
+387,The Little Dippers,5.2,95.7
+388,Madness,5.1,95.8
+389,CHVRCHES,5.1,95.8
+390,Mitzi,5.1,95.8
+391,Backstreet Boys,5.1,95.8
+392,Zev Weinstein,5.0,95.9
+393,Clap Your Hands Say Yeah,5.0,95.9
+394,The Offspring,5.0,95.9
+395,The Black Keys,5.0,95.9
+396,Caleb Darger,4.9,95.9
+397,Paul McCartney,4.9,96.0
+398,Magic System,4.9,96.0
+399,United States Marine Band,4.8,96.0
+400,Will Connolly,4.8,96.0
+401,Owl City,4.8,96.1
+402,Chumbawamba,4.8,96.1
+403,Grandaddy,4.8,96.1
+404,The Chosen,4.8,96.1
+405,Howard Shore,4.7,96.1
+406,Bag Raiders,4.7,96.2
+407,John Barry,4.7,96.2
+408,Beyoncé,4.7,96.2
+409,KISS,4.7,96.2
+410,Lou Bega,4.7,96.2
+411,Trapt,4.6,96.3
+412,Bruce Springsteen,4.6,96.3
+413,Ween,4.6,96.3
+414,NEIKED,4.6,96.3
+415,Mouse Rat,4.6,96.3
+416,Sea Wolf,4.6,96.4
+417,Chappell Roan,4.6,96.4
+418,B.o.B,4.5,96.4
+419,Klaus Badelt,4.5,96.4
+420,We Were Promised Jetpacks,4.5,96.4
+421,Dinosaur Jr.,4.5,96.5
+422,Young MC,4.5,96.5
+423,Vitas,4.4,96.5
+424,Albert Hammond Jr,4.3,96.5
+425,Deniece Williams,4.3,96.5
+426,Luis Fonsi,4.3,96.6
+427,Phantom Of The Opera Original London Cast,4.3,96.6
+428,MercyMe,4.3,96.6
+429,Trent Reznor and Atticus Ross,4.2,96.6
+430,Stevie Wonder,4.2,96.6
+431,Death Cab for Cutie,4.2,96.6
+432,Black Box,4.2,96.7
+433,SpongeBob SquarePants,4.1,96.7
+434,Erasure,4.1,96.7
+435,Bob's Burgers,4.1,96.7
+436,Heroes Del Silencio,4.1,96.7
+437,Ryan Gosling,4.1,96.8
+438,Manimo,4.1,96.8
+439,Tonique & Man,4.1,96.8
+440,Valmont,4.0,96.8
+441,Mariah Carey,4.0,96.8
+442,Carl Douglas,4.0,96.8
+443,Dalida,4.0,96.9
+444,Butterfly Boucher,4.0,96.9
+445,The Raconteurs,4.0,96.9
+446,ILLENIUM,4.0,96.9
+447,Darude,4.0,96.9
+448,Typhoon,3.9,96.9
+449,Post Malone,3.9,97.0
+450,David Bowie,3.9,97.0
+451,Camille Yembe,3.9,97.0
+452,Charles Trenet,3.9,97.0
+453,Jamiroquai,3.9,97.0
+454,M.I.A.,3.9,97.1
+455,Two Door Cinema Club,3.8,97.1
+456,Ratatat,3.8,97.1
+457,Champions United,3.8,97.1
+458,7Horse,3.7,97.1
+459,TOTO,3.7,97.1
+460,The Muppets,3.7,97.2
+461,The Kooks,3.7,97.2
+462,Mazzy Star,3.7,97.2
+463,L'Orchestra Cinematique,3.7,97.2
+464,Weekend Affair,3.6,97.2
+465,Enya,3.6,97.2
+466,Lucienne Delyle,3.6,97.2
+467,The Avalanches,3.6,97.3
+468,Vansire,3.6,97.3
+469,Night Drive,3.6,97.3
+470,Michael Bublé,3.6,97.3
+471,Lou Reed,3.6,97.3
+472,A Space Odyssey,3.6,97.3
+473,Joy Division,3.5,97.4
+474,Don Omar,3.5,97.4
+475,Jay Sean,3.5,97.4
+476,Saint Motel,3.5,97.4
+477,Roseburg,3.5,97.4
+478,The All-American Rejects,3.5,97.4
+479,Rema,3.5,97.4
+480,Chevelle,3.4,97.5
+481,Bon Entendeur,3.4,97.5
+482,Richard Price,3.3,97.5
+483,Modest Mouse,3.3,97.5
+484,Depswa,3.3,97.5
+485,Santana,3.3,97.5
+486,OMI,3.3,97.5
+487,Serepocaiontas,3.3,97.6
+488,Bleu Toucan,3.2,97.6
+489,Digitalism,3.2,97.6
+490,Eurythmics,3.2,97.6
+491,The Cars,3.2,97.6
+492,Fleet Foxes,3.2,97.6
+493,Elliott Jack Sansom,3.2,97.6
+494,CHIC,3.2,97.7
+495,Mikel,3.1,97.7
+496,Dresses,3.1,97.7
+497,Darius,3.1,97.7
+498,Stone Temple Pilots,3.1,97.7
+499,Sam Gellaitry,3.0,97.7
+500,José Feliciano,3.0,97.7
+501,Andy Williams,3.0,97.8
+502,Social Distortion,3.0,97.8
+503,Sports,3.0,97.8
+504,Traditional,3.0,97.8
+505,Johnny Cash,2.9,97.8
+506,Steve Miller Band,2.9,97.8
+507,INXS,2.9,97.8
+508,Jack Black,2.9,97.8
+509,"Earth, Wind & Fire",2.9,97.9
+510,Europe,2.9,97.9
+511,Roger Bart,2.9,97.9
+512,Redbone,2.9,97.9
+513,Nathalie Et Guillaume,2.9,97.9
+514,The Hollies,2.9,97.9
+515,La Belle Vie,2.9,97.9
+516,Chayanne,2.8,97.9
+517,Froggy Fresh,2.8,98.0
+518,Pink Martini,2.8,98.0
+519,Bolivard,2.8,98.0
+520,Hot Butter,2.8,98.0
+521,Arcane,2.8,98.0
+522,Ten Years After,2.8,98.0
+523,Pogo,2.8,98.0
+524,House Of Pain,2.8,98.0
+525,Ylvis,2.8,98.1
+526,The London National Philharmonic Orchestra. Arranged and Conducted By Lex De Azevedo.,2.7,98.1
+527,Iron Maiden,2.7,98.1
+528,Paris Café Society,2.7,98.1
+529,Alan Menken,2.7,98.1
+530,Naast,2.7,98.1
+531,MC Kevinho,2.7,98.1
+532,Metro Boomin,2.7,98.1
+533,Vanille,2.7,98.2
+534,Khruangbin,2.7,98.2
+535,The Head And The Heart,2.7,98.2
+536,Bobby Darin,2.6,98.2
+537,Gus Viseur Et Son Orchestre,2.6,98.2
+538,Gregory Mann,2.6,98.2
+539,Louis Lambillotte,2.5,98.2
+540,Still Woozy,2.5,98.2
+541,Dorian,2.5,98.2
+542,Cam Cole,2.5,98.3
+543,"Arturo ""Zambo"" Cavero",2.5,98.3
+544,Devendra Banhart,2.5,98.3
+545,Brooks & Dunn,2.5,98.3
+546,David Glen Eisley,2.5,98.3
+547,Soulja Boy,2.5,98.3
+548,Los Del Rio,2.4,98.3
+549,Gillian Hills,2.4,98.3
+550,The Bravery,2.4,98.3
+551,Hampton The Hampster,2.3,98.3
+552,Parcels,2.3,98.4
+553,Alice Deejay,2.3,98.4
+554,RealE,2.3,98.4
+555,Cinder,2.2,98.4
+556,Guster,2.2,98.4
+557,Scatman John,2.2,98.4
+558,Andrea Bocelli,2.2,98.4
+559,Gaten Matarazzo,2.2,98.4
+560,Foghat,2.2,98.4
+561,Aqua,2.2,98.4
+562,London Symphony Orchestra,2.1,98.5
+563,Brenda Lee,2.1,98.5
+564,The London Ensemble,2.1,98.5
+565,Babe Rainbow,2.1,98.5
+566,The Stone Roses,2.1,98.5
+567,Someone Still Loves You Boris Yeltsin,2.1,98.5
+568,The Royal Canadian Mounted Police Band & Soloists,2.0,98.5
+569,Gus Viseur,2.0,98.5
+570,LMFAO,2.0,98.5
+571,Blue Claw Philharmonic,2.0,98.5
+572,Juice WRLD,2.0,98.5
+573,Scizzie,1.9,98.6
+574,Outkast,1.9,98.6
+575,National Anthem Band,1.8,98.6
+576,Kids United,1.8,98.6
+577,El Chombo,1.8,98.6
+578,Chuck Berry,1.7,98.6
+579,Baha Men,1.7,98.6
+580,Gryffin,1.7,98.6
+581,Eva Ayllón,1.7,98.6
+582,Caroline Rose,1.7,98.6
+583,Unknown Mortal Orchestra,1.7,98.6
+584,Sophie Madeleine,1.6,98.6
+585,Talk Talk,1.6,98.6
+586,Tom Waits,1.6,98.7
+587,Pink Guy,1.6,98.7
+588,Royal Blood,1.6,98.7
+589,Michael Gray,1.6,98.7
+590,Lit,1.6,98.7
+591,Amy Winehouse,1.6,98.7
+592,We Are Messengers,1.6,98.7
+593,Bongo Cat,1.6,98.7
+594,TOLEDO,1.5,98.7
+595,3 Doors Down,1.5,98.7
+596,Neil Diamond,1.5,98.7
+597,Mumford & Sons,1.5,98.7
+598,Marty Haugen,1.5,98.7
+599,Kahoot!,1.5,98.7
+600,White Zombie,1.5,98.7
+601,Sarcastic Sounds,1.4,98.8
+602,The Outfield,1.4,98.8
+603,Fastball,1.4,98.8
+604,Hikaru Utada,1.4,98.8
+605,The Black Angels,1.4,98.8
+606,Nicolas Godin,1.4,98.8
+607,Blondie,1.4,98.8
+608,The Goo Goo Dolls,1.4,98.8
+609,Spice Girls,1.4,98.8
+610,Alphaville,1.4,98.8
+611,Sensual Karicia,1.4,98.8
+612,Isola,1.4,98.8
+613,Soft Cell,1.4,98.8
+614,Nothing But Thieves,1.4,98.8
+615,Glocal Orchestra,1.3,98.8
+616,The Fratellis,1.3,98.8
+617,Matthew Wilder,1.3,98.9
+618,Megadeth,1.3,98.9
+619,The Morning Benders,1.3,98.9
+620,Mychael Danna,1.3,98.9
+621,Yamê,1.3,98.9
+622,White Lies,1.3,98.9
+623,of Montreal,1.3,98.9
+624,The Monkees,1.3,98.9
+625,Poison,1.3,98.9
+626,Incubus,1.3,98.9
+627,Stacey Q,1.3,98.9
+628,Electric Light Orchestra,1.3,98.9
+629,Stevie Ray Vaughan,1.3,98.9
+630,Mott The Hoople,1.2,98.9
+631,John Farnham,1.2,98.9
+632,Berlin,1.2,98.9
+633,Supergrass,1.2,98.9
+634,The Notorious B.I.G.,1.2,98.9
+635,Manu Chao,1.2,99.0
+636,Matt and Kim,1.2,99.0
+637,Macklemore,1.2,99.0
+638,Hockey,1.2,99.0
+639,Mask,1.2,99.0
+640,Adele,1.2,99.0
+641,Skillet,1.1,99.0
+642,Led Zeppelin,1.1,99.0
+643,The Rah Band,1.1,99.0
+644,Thalia,1.1,99.0
+645,Intenational Orchestra,1.1,99.0
+646,Yellowcard,1.1,99.0
+647,Mickey Rooney,1.1,99.0
+648,GROUPLOVE,1.1,99.0
+649,OK Go,1.1,99.0
+650,Julia Nunes,1.1,99.0
+651,SLACKCiRCUS,1.1,99.0
+652,Van She,1.1,99.0
+653,Aaron Lohr,1.1,99.0
+654,Fleetwood Mac,1.1,99.0
+655,FSU Marching Chiefs,1.1,99.0
+656,Sleigh Bells,1.1,99.1
+657,Claptone,1.1,99.1
+658,The Patriotic Canadians,1.0,99.1
+659,Subatomic Studios,1.0,99.1
+660,Slayer,1.0,99.1
+661,The Velvet Underground,1.0,99.1
+662,Lamb of God,1.0,99.1
+663,U.S. Army Band,1.0,99.1
+664,Joe Pera Talks With You,1.0,99.1
+665,Paul Kalkbrenner,1.0,99.1
+666,Peaches & Herb,1.0,99.1
+667,Ricky Martin,1.0,99.1
+668,Jacqueline Taieb,1.0,99.1
+669,Bernd Schoenhart,1.0,99.1
+670,The New Division,1.0,99.1
+671,Robin Thicke,1.0,99.1
+672,Pitbull,1.0,99.1
+673,Nick Cave & The Bad Seeds,0.9,99.1
+674,Ariel Pink,0.9,99.1
+675,Nicky Jam,0.9,99.1
+676,Rusted Root,0.9,99.1
+677,Black Eyed Peas,0.9,99.1
+678,Orchestre Philharmonique National de Pologne,0.9,99.1
+679,Musique De La Garde Républicaine,0.9,99.2
+680,Jónsi,0.9,99.2
+681,The Ruffled Feathers,0.9,99.2
+682,The Walkmen,0.9,99.2
+683,Cutting Crew,0.9,99.2
+684,Lykke Li,0.9,99.2
+685,Three Days Grace,0.9,99.2
+686,The Edgar Winter Group,0.9,99.2
+687,Mac Miller,0.9,99.2
+688,Sum 41,0.9,99.2
+689,Tom Cochrane,0.9,99.2
+690,Kyo,0.9,99.2
+691,Benson Boone,0.8,99.2
+692,ohdrizyy,0.8,99.2
+693,Percy Faith & His Orchestra,0.8,99.2
+694,Calvin Harris,0.8,99.2
+695,The Soundtrack Studio Stars,0.8,99.2
+696,Crystal Castles,0.8,99.2
+697,Thomas Arne,0.8,99.2
+698,X Ambassadors,0.8,99.2
+699,Phil Harris,0.8,99.2
+700,Camouflage,0.8,99.2
+701,The Lumineers,0.8,99.2
+702,ZZ Top,0.8,99.2
+703,Bill Withers,0.8,99.2
+704,Bandalos Chinos,0.8,99.2
+705,009 Sound System,0.8,99.2
+706,The Banzai Predicament,0.8,99.3
+707,The Neighbourhood,0.7,99.3
+708,Mecano,0.7,99.3
+709,Uncle Kracker,0.7,99.3
+710,Eduard Khil,0.7,99.3
+711,Cracker,0.7,99.3
+712,Inti-Illimani,0.7,99.3
+713,Dan Hartman,0.7,99.3
+714,Them Crooked Vultures,0.7,99.3
+715,Chieko Baisho,0.7,99.3
+716,Andrew Lloyd Webber,0.7,99.3
+717,Elia y Elizabeth,0.7,99.3
+718,Caesars,0.7,99.3
+719,Bruno Mars,0.7,99.3
+720,Julie Andrews,0.7,99.3
+721,Steven Universe,0.7,99.3
+722,The City of Prague Philharmonic Orchestra,0.7,99.3
+723,Carly Rae Jepsen,0.7,99.3
+724,Alabama Shakes,0.7,99.3
+725,rafaelorue15,0.7,99.3
+726,Mammothor,0.7,99.3
+727,Zach Bryan,0.7,99.3
+728,The Decemberists,0.7,99.3
+729,Disney Studio Chorus,0.7,99.3
+730,Grand National Ensemble,0.7,99.3
+731,IAN SWEET,0.7,99.3
+732,Ali Dee,0.7,99.3
+733,Mr. Trololo,0.6,99.3
+734,Alok,0.6,99.3
+735,Sex Pistols,0.6,99.3
+736,The Rolling Stones,0.6,99.3
+737,GIMS,0.6,99.3
+738,Haruomi Hosono,0.6,99.3
+739,Jeanette,0.6,99.4
+740,Flo Rida,0.6,99.4
+741,Egdelwonk,0.6,99.4
+742,Her's,0.6,99.4
+743,HOTEI,0.6,99.4
+744,Evanescence,0.6,99.4
+745,Big Country,0.6,99.4
+746,Zaz,0.6,99.4
+747,Crowded House,0.6,99.4
+748,Brigitte Bardot,0.6,99.4
+749,Moving Pictures,0.6,99.4
+750,The Proclaimers,0.6,99.4
+751,Buffalo Springfield,0.6,99.4
+752,Roger Hoffman,0.6,99.4
+753,2Pac,0.6,99.4
+754,Frank Ocean,0.6,99.4
+755,Fatboy Slim,0.6,99.4
+756,Flaw,0.6,99.4
+757,Adventure Time,0.6,99.4
+758,Bacilos,0.6,99.4
+759,James Brown & The Famous Flames,0.6,99.4
+760,YOASOBI,0.6,99.4
+761,Pete Yorn,0.6,99.4
+762,Mr Little Jeans,0.6,99.4
+763,Stacey Kent,0.5,99.4
+764,Frank Sinatra,0.5,99.4
+765,Idina Menzel,0.5,99.4
+766,Alan Silvestri,0.5,99.4
+767,Mark Ayres,0.5,99.4
+768,Bombay Bicycle Club,0.5,99.4
+769,Absolute Valentine,0.5,99.4
+770,James Horner,0.5,99.4
+771,The Doors,0.5,99.4
+772,Scorpions,0.5,99.4
+773,Marc Anthony,0.5,99.4
+774,Camden,0.5,99.4
+775,Erik Satie,0.5,99.4
+776,Gala,0.5,99.4
+777,Beach Fossils,0.5,99.4
+778,Novedades Carminha,0.5,99.4
+779,Misfits meet The Nutley Brass,0.5,99.4
+780,Billy Talent,0.5,99.4
+781,Amanda Portales,0.5,99.5
+782,Baauer,0.5,99.5
+783,Creedence Clearwater Revival,0.5,99.5
+784,Iron & Wine,0.5,99.5
+785,The Parlor Mob,0.5,99.5
+786,Ed Ivory,0.5,99.5
+787,Azumi Inoue,0.5,99.5
+788,Wally Boag,0.5,99.5
+789,Plain White T's,0.5,99.5
+790,Soundtrack Guru,0.5,99.5
+791,The Dwarf Chorus,0.5,99.5
+792,Emile Prud'homme Et Son Orchestre,0.5,99.5
+793,Justin Timberlake,0.5,99.5
+794,Fitz and The Tantrums,0.5,99.5
+795,Jake Kaufman,0.5,99.5
+796,Taio Cruz,0.5,99.5
+797,Edward Elgar,0.5,99.5
+798,John Morgan Orquesta,0.5,99.5
+799,Daddy Yankee,0.4,99.5
+800,The Vapors,0.4,99.5
+801,Pinkfong,0.4,99.5
+802,MC Hammer,0.4,99.5
+803,Trevor Jones,0.4,99.5
+804,Rikas,0.4,99.5
+805,alt-J,0.4,99.5
+806,Michelle Tumes,0.4,99.5
+807,The Guess Who,0.4,99.5
+808,Therapie TAXI,0.4,99.5
+809,Ozuna,0.4,99.5
+810,MOTO BANDIT,0.4,99.5
+811,Nathan Lane,0.4,99.5
+812,Holy Ghost!,0.4,99.5
+813,Goldeneye Ringtones,0.4,99.5
+814,Israel Kamakawiwo'ole,0.4,99.5
+815,Richard Iacona,0.4,99.5
+816,T. Rex,0.4,99.5
+817,Guy Sebastian,0.4,99.5
+818,Poolside,0.4,99.5
+819,Bronski Beat,0.4,99.5
+820,Sabrina Carpenter,0.4,99.5
+821,Josh Garrels,0.4,99.5
+822,Porter Robinson,0.4,99.5
+823,Alturas,0.4,99.5
+824,The English Beat,0.4,99.5
+825,Mark Ronson,0.4,99.5
+826,Thurston Harris,0.4,99.5
+827,You'll Never Get to Heaven,0.4,99.5
+828,Judas Priest,0.4,99.5
+829,Grupo Soñador,0.4,99.5
+830,Shawn Mendes,0.4,99.5
+831,John Debney,0.4,99.5
+832,Noah Kahan,0.4,99.5
+833,Klô Pelgag,0.4,99.6
+834,Pomplamoose,0.4,99.6
+835,Paradis,0.4,99.6
+836,Kelly Clarkson,0.4,99.6
+837,little hurricane,0.4,99.6
+838,Natasha Bedingfield,0.4,99.6
+839,Filter,0.4,99.6
+840,Timbaland,0.4,99.6
+841,Paulina Rubio,0.4,99.6
+842,David Newman,0.4,99.6
+843,Cetu Javu,0.4,99.6
+844,Rufus Wainwright,0.4,99.6
+845,Tartan Army,0.4,99.6
+846,Yahosh Bonner,0.4,99.6
+847,Kyle Dixon & Michael Stein,0.4,99.6
+848,MC Fioti,0.4,99.6
+849,Mark Morrison,0.4,99.6
+850,The Verve,0.4,99.6
+851,Soundgarden,0.4,99.6
+852,Robyn,0.4,99.6
+853,Tom Petty and the Heartbreakers,0.4,99.6
+854,I'm From Barcelona,0.3,99.6
+855,Patrick Sweany,0.3,99.6
+856,Drowning Pool,0.3,99.6
+857,Jason Segel,0.3,99.6
+858,Peter Dodds McCormick,0.3,99.6
+859,Duck Sauce,0.3,99.6
+860,Brandon Flowers,0.3,99.6
+861,Course Of Nature,0.3,99.6
+862,Hot Dad,0.3,99.6
+863,Fred Mollin,0.3,99.6
+864,Eagles Of Death Metal,0.3,99.6
+865,Martin Stig Andersen,0.3,99.6
+866,Sweet,0.3,99.6
+867,The Wombats,0.3,99.6
+868,Hüsker Dü,0.3,99.6
+869,The Griswolds,0.3,99.6
+870,London Voices,0.3,99.6
+871,Billy Joel,0.3,99.6
+872,The Wanton Bishops,0.3,99.6
+873,Elton John,0.3,99.6
+874,Bellini,0.3,99.6
+875,SG Lewis,0.3,99.6
+876,Spandau Ballet,0.3,99.6
+877,Scott Benson Band,0.3,99.6
+878,VØJ,0.3,99.6
+879,The Black Crowes,0.3,99.6
+880,Over the Garden Wall,0.3,99.6
+881,Jelly Roll,0.3,99.6
+882,Icona Pop,0.3,99.6
+883,Becky G,0.3,99.6
+884,The Kinks,0.3,99.6
+885,Lifer,0.3,99.6
+886,Fall Out Boy,0.3,99.6
+887,Lous and The Yakuza,0.3,99.6
+888,Chorus - Hercules,0.3,99.6
+889,Sen Senra,0.3,99.6
+890,The Citizens of Halloween,0.3,99.6
+891,The 8-Bit Big Band,0.3,99.6
+892,Changing Faces,0.3,99.6
+893,a-ha,0.3,99.6
+894,Michigan State University Spartan Marching Band,0.3,99.6
+895,The Gregory Brothers,0.3,99.6
+896,Les Greene,0.3,99.6
+897,Randy Edelman,0.3,99.6
+898,Qitup,0.3,99.6
+899,The M Machine,0.3,99.6
+900,Françoise Hardy,0.3,99.6
+901,Tangerine Kitty,0.3,99.6
+902,Day Wave,0.3,99.6
+903,Glimlip,0.3,99.7
+904,Bring Me The Horizon,0.3,99.7
+905,Yelle,0.3,99.7
+906,Hillsong Worship,0.3,99.7
+907,Young the Giant,0.3,99.7
+908,Mississippi State University Bands,0.3,99.7
+909,Jaguar Sun,0.3,99.7
+910,Pelo D'Ambrosio,0.3,99.7
+911,Miles Teller,0.3,99.7
+912,Cream,0.3,99.7
+913,Rubel,0.3,99.7
+914,Free,0.3,99.7
+915,Grupo Niche,0.3,99.7
+916,LAKE,0.3,99.7
+917,Gnarls Barkley,0.3,99.7
+918,Farruko,0.3,99.7
+919,Israel,0.3,99.7
+920,Madonna,0.3,99.7
+921,The Wiggles,0.3,99.7
+922,Daryl Hall & John Oates,0.3,99.7
+923,Death From Above 1979,0.3,99.7
+924,Step Rockets,0.3,99.7
+925,Generationals,0.3,99.7
+926,Mister Rogers,0.3,99.7
+927,Major Lazer,0.3,99.7
+928,The Von Bondies,0.2,99.7
+929,Elayna Boynton,0.2,99.7
+930,Animaniacs,0.2,99.7
+931,Toby Keith,0.2,99.7
+932,The Mooney Suzuki,0.2,99.7
+933,Dire Straits,0.2,99.7
+934,Fort Minor,0.2,99.7
+935,insaneintherainmusic,0.2,99.7
+936,György Ligeti,0.2,99.7
+937,Ritchie Valens,0.2,99.7
+938,Genesis,0.2,99.7
+939,Joyce Jonathan,0.2,99.7
+940,Foals,0.2,99.7
+941,Gary Clark Jr.,0.2,99.7
+942,Unspoken,0.2,99.7
+943,Marsheaux,0.2,99.7
+944,Escape the Fate,0.2,99.7
+945,Parov Stelar,0.2,99.7
+946,Judah Earl,0.2,99.7
+947,Mr Weebl,0.2,99.7
+948,Blossoms,0.2,99.7
+949,David Ogden Stiers,0.2,99.7
+950,Sione Liti,0.2,99.7
+951,Tay-K,0.2,99.7
+952,R.L. Burnside,0.2,99.7
+953,Hope Levy,0.2,99.7
+954,The Chemical Brothers,0.2,99.7
+955,Herb Alpert & The Tijuana Brass,0.2,99.7
+956,Eric Clapton,0.2,99.7
+957,LEISURE,0.2,99.7
+958,Alien Ant Farm,0.2,99.7
+959,Roberto Torres,0.2,99.7
+960,Kenny Maness,0.2,99.7
+961,Caye,0.2,99.7
+962,Bob Marley & The Wailers,0.2,99.7
+963,The B-52's,0.2,99.7
+964,Superorganism,0.2,99.7
+965,Ash,0.2,99.7
+966,Hozier,0.2,99.7
+967,Everclear,0.2,99.7
+968,Alizzz,0.2,99.7
+969,The Dandy Warhols,0.2,99.7
+970,Andrew W.K.,0.2,99.7
+971,John Williamson,0.2,99.7
+972,Gwen Stefani,0.2,99.7
+973,Norman Greenbaum,0.2,99.7
+974,Creed,0.2,99.7
+975,DJ Snake,0.2,99.7
+976,DJ Mehdi,0.2,99.7
+977,Macklemore & Ryan Lewis,0.2,99.7
+978,C418,0.2,99.7
+979,Siouxsie and the Banshees,0.2,99.7
+980,Kendrick Lamar,0.2,99.7
+981,Wayne Jones,0.2,99.7
+982,Yves Montand,0.2,99.7
+983,Sufjan Stevens,0.2,99.7
+984,Gotye,0.2,99.7
+985,The Ataris,0.2,99.7
+986,MathematicPony,0.2,99.7
+987,SGX,0.2,99.7
+988,Vacations,0.2,99.7
+989,Oingo Boingo,0.2,99.7
+990,Marshmello,0.2,99.7
+991,Dmitri Shostakovich,0.2,99.7
+992,Trap Geek,0.2,99.7
+993,Daniel Colin,0.2,99.7
+994,Dua Lipa,0.2,99.7
+995,Kesha,0.2,99.7
+996,America,0.2,99.7
+997,Thomas Newman,0.2,99.7
+998,Charlotte Gainsbourg,0.2,99.7
+999,ZAYN,0.2,99.7
+1000,Noel Gallagher's High Flying Birds,0.2,99.7
+1001,Don McLean,0.2,99.7
+1002,Kirkkovene,0.2,99.7
+1003,The Stooges,0.2,99.7
+1004,Jodi Benson,0.2,99.7
+1005,Yellowman,0.2,99.7
+1006,The Thermals,0.2,99.7
+1007,4 Strings,0.2,99.7
+1008,Kevin McKay,0.2,99.8
+1009,Easy Giant,0.2,99.8
+1010,Motörhead,0.2,99.8
+1011,Royal Philharmonic Orchestra,0.2,99.8
+1012,Ivano Pavesi,0.2,99.8
+1013,Good Neighbours,0.2,99.8
+1014,Audioslave,0.2,99.8
+1015,Alfie Templeman,0.2,99.8
+1016,Kristen Bell,0.2,99.8
+1017,Nina Simone,0.2,99.8
+1018,Richard Armitage,0.2,99.8
+1019,Frou Frou,0.2,99.8
+1020,John Powell,0.2,99.8
+1021,J Balvin,0.2,99.8
+1022,Emmy Rossum,0.2,99.8
+1023,Pixies,0.2,99.8
+1024,Los Tucanes De Tijuana,0.2,99.8
+1025,Gang Of Four,0.2,99.8
+1026,The Used,0.2,99.8
+1027,James Brown,0.2,99.8
+1028,Rise Against,0.2,99.8
+1029,Violent Femmes,0.2,99.8
+1030,Toploader,0.2,99.8
+1031,Flight of the Conchords,0.2,99.8
+1032,Bill Farmer,0.2,99.8
+1033,Black M,0.2,99.8
+1034,Balu Brigada,0.2,99.8
+1035,The Spinners,0.2,99.8
+1036,NBSPLV,0.2,99.8
+1037,The Script,0.2,99.8
+1038,Samuel E. Wright,0.2,99.8
+1039,Alicia Keys,0.2,99.8
+1040,The Revivalists,0.2,99.8
+1041,Fontaines D.C.,0.2,99.8
+1042,Marcy Playground,0.2,99.8
+1043,John Stafford Smith,0.2,99.8
+1044,The Bobby Fuller Four,0.2,99.8
+1045,Mitú,0.2,99.8
+1046,Future,0.2,99.8
+1047,Rammstein,0.2,99.8
+1048,311,0.2,99.8
+1049,Eddie Murphy,0.2,99.8
+1050,DeerPark Reflections,0.2,99.8
+1051,Rooney,0.2,99.8
+1052,Duckwrth,0.1,99.8
+1053,The Asteroids Galaxy Tour,0.1,99.8
+1054,Cypress Hill,0.1,99.8
+1055,Los Ángeles Azules,0.1,99.8
+1056,Disclosure,0.1,99.8
+1057,Harry Styles,0.1,99.8
+1058,Hanson,0.1,99.8
+1059,Train,0.1,99.8
+1060,Gaspard Augé,0.1,99.8
+1061,Joris Voorn,0.1,99.8
+1062,The Replacements,0.1,99.8
+1063,Gold,0.1,99.8
+1064,50 Cent,0.1,99.8
+1065,The Animals,0.1,99.8
+1066,Nelly Furtado,0.1,99.8
+1067,The Jacksons,0.1,99.8
+1068,Fujii Kaze,0.1,99.8
+1069,The Cribs,0.1,99.8
+1070,The Kid LAROI,0.1,99.8
+1071,Jackie Wilson,0.1,99.8
+1072,Meine Meinung,0.1,99.8
+1073,Julie Anthony,0.1,99.8
+1074,Less Than Jake,0.1,99.8
+1075,sumika,0.1,99.8
+1076,Christen Mooney,0.1,99.8
+1077,Wunderhorse,0.1,99.8
+1078,Joji Hirota,0.1,99.8
+1079,Jeremy Soule,0.1,99.8
+1080,American Authors,0.1,99.8
+1081,Thirty Seconds To Mars,0.1,99.8
+1082,Illapu,0.1,99.8
+1083,Thom Yorke,0.1,99.8
+1084,Wavelayers,0.1,99.8
+1085,Argonaut & Wasp,0.1,99.8
+1086,NEIL FRANCES,0.1,99.8
+1087,NONONO,0.1,99.8
+1088,Cannons,0.1,99.8
+1089,Laurie Darmon,0.1,99.8
+1090,Amy Adams,0.1,99.8
+1091,Prince,0.1,99.8
+1092,The Flaming Lips,0.1,99.8
+1093,Gerard Butler,0.1,99.8
+1094,Bayside Boys,0.1,99.8
+1095,Troy,0.1,99.8
+1096,Louis XIV,0.1,99.8
+1097,U.S.A. For Africa,0.1,99.8
+1098,P.O.D.,0.1,99.8
+1099,TOKiMONSTA,0.1,99.8
+1100,The Rapture,0.1,99.8
+1101,fun.,0.1,99.8
+1102,BØRNS,0.1,99.8
+1103,War,0.1,99.8
+1104,LANY,0.1,99.8
+1105,Brad Paisley,0.1,99.8
+1106,Brian Wilson,0.1,99.8
+1107,Def Leppard,0.1,99.8
+1108,"""Weird Al"" Yankovic",0.1,99.8
+1109,Louis Armstrong,0.1,99.8
+1110,The Doobie Brothers,0.1,99.8
+1111,Frehel,0.1,99.8
+1112,Air Traffic,0.1,99.8
+1113,Jake Bugg,0.1,99.8
+1114,Claudio Capéo,0.1,99.8
+1115,Caliza Lavalle,0.1,99.8
+1116,The Arcs,0.1,99.8
+1117,James Newton Howard,0.1,99.8
+1118,Luna Shadows,0.1,99.8
+1119,John Batdorf,0.1,99.8
+1120,Motorcycle,0.1,99.8
+1121,Josh Groban,0.1,99.8
+1122,Scissor Sisters,0.1,99.8
+1123,Yann Tiersen,0.1,99.8
+1124,Pyotr Ilyich Tchaikovsky,0.1,99.8
+1125,Youngblood Hawke,0.1,99.8
+1126,St. Vincent,0.1,99.8
+1127,Little Dragon,0.1,99.8
+1128,Local H,0.1,99.8
+1129,Charly Black,0.1,99.8
+1130,Radio Moscow,0.1,99.8
+1131,Grateful Dead,0.1,99.8
+1132,Butthole Surfers,0.1,99.8
+1133,The Academy Is...,0.1,99.8
+1134,New Radicals,0.1,99.8
+1135,Sugar Ray,0.1,99.8
+1136,Brenton Wood,0.1,99.8
+1137,Shania Twain,0.1,99.8
+1138,MTNS,0.1,99.8
+1139,Catfish and the Bottlemen,0.1,99.8
+1140,Roger Miller,0.1,99.8
+1141,Elastica,0.1,99.8
+1142,Dwayne Johnson,0.1,99.8
+1143,John Newman,0.1,99.8
+1144,Curtis Mayfield,0.1,99.8
+1145,Sammy Davis Jr.,0.1,99.8
+1146,The Surfaris,0.1,99.8
+1147,Cobra Starship,0.1,99.8
+1148,Puddle Of Mudd,0.1,99.8
+1149,Real McCoy,0.1,99.8
+1150,Chamillionaire,0.1,99.8
+1151,Paul Simon,0.1,99.8
+1152,BAYNK,0.1,99.8
+1153,Kings Kaleidoscope Hymns,0.1,99.8
+1154,Shaggy,0.1,99.8
+1155,Pierce The Veil,0.1,99.8
+1156,Harvey Danger,0.1,99.8
+1157,Buzzcocks,0.1,99.8
+1158,The Cramps,0.1,99.8
+1159,The UK Pep Band,0.1,99.8
+1160,The War On Drugs,0.1,99.8
+1161,The Midnight,0.1,99.8
+1162,lovelytheband,0.1,99.8
+1163,Cast - Family Guy,0.1,99.8
+1164,Sublime,0.1,99.8
+1165,Stephane Wrembel,0.1,99.8
+1166,April March,0.1,99.8
+1167,AiScReam,0.1,99.8
+1168,Gin Blossoms,0.1,99.8
+1169,Jeff Menken,0.1,99.8
+1170,Built To Spill,0.1,99.8
+1171,Mac DeMarco,0.1,99.8
+1172,'Til Tuesday,0.1,99.8
+1173,Garbage,0.1,99.8
+1174,Temples,0.1,99.8
+1175,The Meters,0.1,99.8
+1176,Jerry Herman,0.1,99.8
+1177,Le Tigre,0.1,99.8
+1178,sundial,0.1,99.8
+1179,Toadies,0.1,99.8
+1180,Jason Derulo,0.1,99.8
+1181,Little Joy,0.1,99.9
+1182,The Fearless Flyers,0.1,99.9
+1183,The Champs,0.1,99.9
+1184,Metronomy,0.1,99.9
+1185,Sidewalks and Skeletons,0.1,99.9
+1186,The Wallflowers,0.1,99.9
+1187,Offset,0.1,99.9
+1188,Lost Frequencies,0.1,99.9
+1189,Greta Van Fleet,0.1,99.9
+1190,Bryan Adams,0.1,99.9
+1191,Angèle,0.1,99.9
+1192,Trois Cafés Gourmands,0.1,99.9
+1193,Ferdk,0.1,99.9
+1194,Fauxny,0.1,99.9
+1195,deadmau5,0.1,99.9
+1196,Don Henley,0.1,99.9
+1197,Blood Cultures,0.1,99.9
+1198,Atlas Genius,0.1,99.9
+1199,Richard M. Sherman,0.1,99.9
+1200,From Zero,0.1,99.9
+1201,Eddie Vedder,0.1,99.9
+1202,Dexys Midnight Runners,0.1,99.9
+1203,BB Brunes,0.1,99.9
+1204,Sir Sly,0.1,99.9
+1205,Breaking Benjamin,0.1,99.9
+1206,Sebastian Yatra,0.1,99.9
+1207,The Diogenes Club,0.1,99.9
+1208,Berywam,0.1,99.9
+1209,Stavroz,0.1,99.9
+1210,Taking Back Sunday,0.1,99.9
+1211,Mike Salta,0.1,99.9
+1212,Parliament,0.1,99.9
+1213,Parry Gripp,0.1,99.9
+1214,Keane,0.1,99.9
+1215,TOOL,0.1,99.9
+1216,Young & Sick,0.1,99.9
+1217,Chet Baker,0.1,99.9
+1218,Band Of Skulls,0.1,99.9
+1219,Stray Cats,0.1,99.9
+1220,Swae Lee,0.1,99.9
+1221,Kool & The Gang,0.1,99.9
+1222,Pinback,0.1,99.9
+1223,Yes,0.1,99.9
+1224,Dashboard Confessional,0.1,99.9
+1225,Smith & Mudd,0.1,99.9
+1226,Melodysheep,0.1,99.9
+1227,Mike Posner,0.1,99.9
+1228,Yanni,0.1,99.9
+1229,TLC,0.1,99.9
+1230,The Dave Brubeck Quartet,0.1,99.9
+1231,The Knack,0.1,99.9
+1232,Los Jaivas,0.1,99.9
+1233,The Jewish Starlight Orchestra,0.1,99.9
+1234,General Public,0.1,99.9
+1235,Bastille,0.1,99.9
+1236,Mountain,0.1,99.9
+1237,Lenny Kravitz,0.1,99.9
+1238,Dave Pierce,0.1,99.9
+1239,Twisted Sister,0.1,99.9
+1240,Hey Champ,0.1,99.9
+1241,Doja Cat,0.1,99.9
+1242,Harry Chapin,0.1,99.9
+1243,Toro y Moi,0.1,99.9
+1244,King Harvest,0.1,99.9
+1245,La Roux,0.1,99.9
+1246,Durand Jones & The Indications,0.1,99.9
+1247,Big Wild,0.1,99.9
+1248,Bat For Lashes,0.1,99.9
+1249,The Vines,0.1,99.9
+1250,Paolo Nutini,0.1,99.9
+1251,The Lathums,0.1,99.9
+1252,Switchfoot,0.1,99.9
+1253,Tycho,0.1,99.9
+1254,Migos,0.1,99.9
+1255,Yoko Shimomura,0.1,99.9
+1256,國際交響樂團,0.1,99.9
+1257,Phineas,0.1,99.9
+1258,The Essex Green,0.1,99.9
+1259,Stereo MC's,0.1,99.9
+1260,Franco Albertini,0.1,99.9
+1261,Djo,0.1,99.9
+1262,Alice Cooper,0.1,99.9
+1263,Kid Rock,0.1,99.9
+1264,Billy Preston,0.1,99.9
+1265,Skylar Spence,0.1,99.9
+1266,The Ventures,0.1,99.9
+1267,Collective Soul,0.1,99.9
+1268,DJ Shadow,0.1,99.9
+1269,Ron Gallo,0.1,99.9
+1270,Deep Purple,0.1,99.9
+1271,The Hellbenders,0.1,99.9
+1272,Masters of Sound,0.1,99.9
+1273,Cherub,0.1,99.9
+1274,Free Nationals,0.1,99.9
+1275,Martin Solveig,0.1,99.9
+1276,Yusuf / Cat Stevens,0.1,99.9
+1277,Michael Kamen,0.1,99.9
+1278,Ghostland Observatory,0.1,99.9
+1279,Myd,0.1,99.9
+1280,The C90s,0.1,99.9
+1281,Pictureplane,0.1,99.9
+1282,The Hellacopters,0.1,99.9
+1283,Papa Roach,0.1,99.9
+1284,Trevor Hall,0.1,99.9
+1285,The Pains Of Being Pure At Heart,0.1,99.9
+1286,Gina G,0.1,99.9
+1287,Anika Noni Rose,0.1,99.9
+1288,John Parr,0.1,99.9
+1289,Future Islands,0.1,99.9
+1290,The Go-Go's,0.1,99.9
+1291,Echo & the Bunnymen,0.1,99.9
+1292,Razorlight,0.1,99.9
+1293,Fine Young Cannibals,0.1,99.9
+1294,Steve Ouimette,0.1,99.9
+1295,Jai Paul,0.1,99.9
+1296,O-Zone,0.1,99.9
+1297,The Marshall Tucker Band,0.1,99.9
+1298,Matthew Mole,0.1,99.9
+1299,Dan Auerbach,0.1,99.9
+1300,Hard-Fi,0.1,99.9
+1301,Hillsong UNITED,0.1,99.9
+1302,Frédéric Chopin,0.1,99.9
+1303,Simian Mobile Disco,0.1,99.9
+1304,sombr,0.1,99.9
+1305,Bad Suns,0.1,99.9
+1306,LAUV,0.1,99.9
+1307,EA SPORTS College Football Marching Band,0.1,99.9
+1308,Navy Band,0.1,99.9
+1309,La Bouche,0.1,99.9
+1310,Maximo Park,0.1,99.9
+1311,October Surprise,0.1,99.9
+1312,Johann Pachelbel,0.1,99.9
+1313,Disciples,0.1,99.9
+1314,Daniel Balavoine,0.1,99.9
+1315,DNCE,0.1,99.9
+1316,FloyyMenor,0.1,99.9
+1317,National Anthem Japan,0.1,99.9
+1318,Ultimate Painting,0.1,99.9
+1319,Wheatus,0.1,99.9
+1320,The Growlers,0.1,99.9
+1321,IDK,0.1,99.9
+1322,CAKE,0.1,99.9
+1323,Yumi Zouma,0.1,99.9
+1324,Nine Inch Nails,0.1,99.9
+1325,The Ronettes,0.1,99.9
+1326,New Found Glory,0.1,99.9
+1327,The National,0.1,99.9
+1328,DMX,0.1,99.9
+1329,Calogero,0.1,99.9
+1330,Jean-Jacques Goldman,0.1,99.9
+1331,Seven Lions,0.1,99.9
+1332,Vince Guaraldi Trio,0.1,99.9
+1333,Clean Bandit,0.1,99.9
+1334,The Dead Weather,0.1,99.9
+1335,London Grammar,0.1,99.9
+1336,Soda Stereo,0.1,99.9
+1337,Violet Sands,0.1,99.9
+1338,The Cardigans,0.1,99.9
+1339,Bachman-Turner Overdrive,0.1,99.9
+1340,Keith David,0.1,99.9
+1341,David Bradley,0.1,99.9
+1342,Ella Fitzgerald,0.1,99.9
+1343,Matt White,0.1,99.9
+1344,MIKA,0.1,99.9
+1345,TileKid,0.1,99.9
+1346,Booker T. & the M.G.'s,0.1,99.9
+1347,Coralie Clement,0.1,99.9
+1348,Billie Holiday,0.1,99.9
+1349,Hot Chocolate,0.1,99.9
+1350,The Helio Sequence,0.1,99.9
+1351,Shakin' Stevens,0.1,99.9
+1352,DJ Sammy,0.1,99.9
+1353,Beady Eye,0.1,99.9
+1354,The Whitest Boy Alive,0.1,99.9
+1355,Real Estate,0.1,99.9
+1356,Kings Kaleidoscope,0.1,99.9
+1357,Liam Gallagher,0.1,99.9
+1358,Live,0.1,99.9
+1359,Ray Lynch,0.1,99.9
+1360,Billie Joe Armstrong,0.1,99.9
+1361,Bruno Coulais,0.1,99.9
+1362,Joseph Aldenzee,0.1,99.9
+1363,The Foundations,0.1,99.9
+1364,Unknown Artist,0.1,99.9
+1365,GEMS,0.1,99.9
+1366,Caamp,0.1,99.9
+1367,We Are The City,0.1,99.9
+1368,Charli xcx,0.1,99.9
+1369,Caribou,0.1,99.9
+1370,Chromeo,0.1,99.9
+1371,Adam Freeland,0.1,99.9
+1372,BLOWSOM,0.1,99.9
+1373,Join The Riot,0.1,99.9
+1374,KT Tunstall,0.1,99.9
+1375,Fredo Viola,0.1,99.9
+1376,GATC,0.1,99.9
+1377,Liam Lynch,0.1,99.9
+1378,Jbird856,0.1,99.9
+1379,Courtney Barnett,0.1,99.9
+1380,Flobots,0.1,99.9
+1381,Seether,0.1,99.9
+1382,Feeder,0.1,99.9
+1383,HUNNY,0.1,99.9
+1384,SOLEIL ROUGE,0.1,99.9
+1385,Bowling For Soup,0.1,99.9
+1386,Pretenders,0.1,99.9
+1387,TV Series Unlimited,0.1,99.9
+1388,Echosmith,0.1,99.9
+1389,Fréro Delavega,0.1,99.9
+1390,Brave Shores,0.1,99.9
+1391,Sam Hulick,0.1,99.9
+1392,Peter Schilling,0.1,99.9
+1393,Joe Walsh,0.1,99.9
+1394,The Subways,0.1,99.9
+1395,Foreigner,0.1,99.9
+1396,Ghost Loft,0.1,99.9
+1397,Courteeners,0.1,99.9
+1398,R.E.M.,0.1,99.9
+1399,The University of Arizona Marching Band,0.1,99.9
+1400,Rogue Wave,0.1,99.9
+1401,Miguel,0.1,99.9
+1402,Primal Scream,0.1,99.9
+1403,The Darkness,0.1,99.9
+1404,Tiny Deaths,0.1,99.9
+1405,Bad Books,0.1,99.9
+1406,Hues Corporation,0.1,99.9
+1407,Rupert Holmes,0.1,99.9
+1408,Ky Vöss,0.1,99.9
+1409,Germs,0.1,99.9
+1410,The Libertines,0.1,99.9
+1411,Francis Cabrel,0.1,99.9
+1412,Salt-N-Pepa,0.1,99.9
+1413,Blackstreet,0.1,99.9
+1414,Henry Mancini,0.1,99.9
+1415,The F-Ups,0.1,99.9
+1416,Nino Rota,0.1,99.9
+1417,Luscious Jackson,0.0,99.9
+1418,Fountains Of Wayne,0.0,99.9
+1419,38 Special,0.0,99.9
+1420,The Tano Jones Revelry,0.0,99.9
+1421,No Joy,0.0,99.9
+1422,Chrome Sparks,0.0,99.9
+1423,AJR,0.0,99.9
+1424,Bluey,0.0,99.9
+1425,Axel Folley,0.0,99.9
+1426,Pet Shop Boys,0.0,99.9
+1427,!!!,0.0,99.9
+1428,Gary Numan,0.0,99.9
+1429,Brad Fiedel,0.0,99.9
+1430,Richard Hell,0.0,99.9
+1431,Vince Staples,0.0,99.9
+1432,Holland Patent Public Library,0.0,99.9
+1433,Juanes,0.0,99.9
+1434,Patrick Wilson,0.0,99.9
+1435,Dropkick Murphys,0.0,99.9
+1436,Martin Garrix,0.0,99.9
+1437,Elle King,0.0,99.9
+1438,G-Eazy,0.0,99.9
+1439,BOYS LIKE GIRLS,0.0,99.9
+1440,The Blue Stones,0.0,99.9
+1441,Afro Medusa,0.0,99.9
+1442,Hoshi,0.0,99.9
+1443,Axwell /\ Ingrosso,0.0,99.9
+1444,Neutral Milk Hotel,0.0,99.9
+1445,Pixie Paris,0.0,99.9
+1446,Wang Chung,0.0,99.9
+1447,Divine Fits,0.0,99.9
+1448,Inhaler,0.0,99.9
+1449,Diane Guerrero,0.0,99.9
+1450,Fergie,0.0,99.9
+1451,Emily Watts,0.0,99.9
+1452,Matchbox Twenty,0.0,99.9
+1453,Hootie & The Blowfish,0.0,99.9
+1454,Ladyhawke,0.0,99.9
+1455,The Amazons,0.0,99.9
+1456,Simple Plan,0.0,99.9
+1457,Mumm-ra,0.0,99.9
+1458,Temple Of The Dog,0.0,99.9
+1459,Yaz,0.0,99.9
+1460,Dolly Parton,0.0,99.9
+1461,Eddy Grant,0.0,99.9
+1462,Metro Station,0.0,99.9
+1463,The Shys,0.0,99.9
+1464,Al Bano And Romina Power,0.0,99.9
+1465,Memory Tapes,0.0,99.9
+1466,Mt. Joy,0.0,99.9
+1467,Amber Mark,0.0,99.9
+1468,The Four Seasons,0.0,99.9
+1469,The Music,0.0,99.9
+1470,Nelly,0.0,99.9
+1471,Dead Boys,0.0,99.9
+1472,Black Flag,0.0,99.9
+1473,Sylvie Vartan,0.0,99.9
+1474,Rick Springfield,0.0,99.9
+1475,5 Seconds of Summer,0.0,99.9
+1476,James Arthur,0.0,99.9
+1477,Allman Brothers Band,0.0,99.9
+1478,Elmer Bernstein,0.0,99.9
+1479,Anoraak,0.0,99.9
+1480,Man Without Country,0.0,99.9
+1481,FKJ,0.0,99.9
+1482,The Cranberries,0.0,99.9
+1483,Cloud Nothings,0.0,99.9
+1484,Sean Kingston,0.0,99.9
+1485,Sean Paul,0.0,99.9
+1486,Richard Strauss,0.0,99.9
+1487,Johnny Marr,0.0,99.9
+1488,The Enemy,0.0,99.9
+1489,The Heavy,0.0,99.9
+1490,The Temptations,0.0,99.9
+1491,The Charlie Daniels Band,0.0,99.9
+1492,The Mamas & The Papas,0.0,99.9
+1493,Beans & Fatback,0.0,99.9
+1494,New York Dolls,0.0,99.9
+1495,PNAU,0.0,99.9
+1496,ILYAA,0.0,99.9
+1497,Marty McFly,0.0,99.9
+1498,STR4TA,0.0,99.9
+1499,Crazy Town,0.0,99.9
+1500,College,0.0,99.9
+1501,22-20s,0.0,99.9
+1502,Rod Stewart,0.0,99.9
+1503,Michael Nyman,0.0,99.9
+1504,Zara Larsson,0.0,99.9
+1505,Jake Chudnow,0.0,99.9
+1506,The Minions,0.0,99.9
+1507,PAW Patrol,0.0,99.9
+1508,The Damned,0.0,99.9
+1509,The Sherlocks,0.0,99.9
+1510,Demi Lovato,0.0,99.9
+1511,Florida Georgia Line,0.0,99.9
+1512,Melody's Echo Chamber,0.0,99.9
+1513,Misfits,0.0,99.9
+1514,Bobby Shmurda,0.0,99.9
+1515,HALCALI,0.0,99.9
+1516,Jennifer Lopez,0.0,99.9
+1517,Marseillaise,0.0,99.9
+1518,Jape,0.0,99.9
+1519,Sugarcult,0.0,99.9
+1520,Baths,0.0,99.9
+1521,Edward Maya,0.0,99.9
+1522,Blind Melon,0.0,99.9
+1523,CKY,0.0,99.9
+1524,Ramin Djawadi,0.0,99.9
+1525,T.S.O.L.,0.0,99.9
+1526,Big Data,0.0,99.9
+1527,The Dutchess & The Duke,0.0,99.9
+1528,Reignwolf,0.0,99.9
+1529,Saliva,0.0,99.9
+1530,MIMOSA,0.0,99.9
+1531,Frightened Rabbit,0.0,99.9
+1532,Eddie Money,0.0,99.9
+1533,Delta Spirit,0.0,99.9
+1534,Paco Versailles,0.0,99.9
+1535,Tegan and Sara,0.0,99.9
+1536,Max Frost,0.0,99.9
+1537,DJ_Dave,0.0,99.9
+1538,John Murphy,0.0,99.9
+1539,Band Aid,0.0,99.9
+1540,Avril Lavigne,0.0,99.9
+1541,Charles Wright & The Watts 103rd Street Rhythm Band,0.0,99.9
+1542,Marlena Shaw,0.0,99.9
+1543,Videoclub,0.0,99.9
+1544,Craft Spells,0.0,99.9
+1545,The OneUps,0.0,99.9
+1546,DragonForce,0.0,99.9
+1547,Living Colour,0.0,99.9
+1548,Robin Schulz,0.0,99.9
+1549,Harry Belafonte,0.0,99.9
+1550,Zedd,0.0,99.9
+1551,Rich Price,0.0,99.9
+1552,Jadu Heart,0.0,99.9
+1553,We Are Scientists,0.0,99.9
+1554,Steve Winwood,0.0,99.9
+1555,The La's,0.0,99.9
+1556,The Primitives,0.0,99.9
+1557,BM,0.0,99.9
+1558,La Femme,0.0,99.9
+1559,Dubdogz,0.0,99.9
+1560,Pennywise,0.0,99.9
+1561,The Sleeping,0.0,99.9
+1562,Pink Floyd,0.0,99.9
+1563,YACHT,0.0,99.9
+1564,Naza,0.0,100.0
+1565,Spector,0.0,100.0
+1566,Q Lazzarus,0.0,100.0
+1567,Mason Williams,0.0,100.0
+1568,Connor Price,0.0,100.0
+1569,Reel 2 Real,0.0,100.0
+1570,Childish Gambino,0.0,100.0
+1571,Busted,0.0,100.0
+1572,Gym Class Heroes,0.0,100.0
+1573,Sex Bob-Omb,0.0,100.0
+1574,Kauf,0.0,100.0
+1575,Du Tonc,0.0,100.0
+1576,Robin S,0.0,100.0
+1577,Basil Poledouris,0.0,100.0
+1578,Glen Campbell,0.0,100.0
+1579,Teena Marie,0.0,100.0
+1580,Friendly Fires,0.0,100.0
+1581,juno,0.0,100.0
+1582,Little Barrie,0.0,100.0
+1583,Claude Debussy,0.0,100.0
+1584,BANNERS,0.0,100.0
+1585,Olivia Dean,0.0,100.0
+1586,daniel.mp3,0.0,100.0
+1587,Aretha Franklin,0.0,100.0
+1588,Blues Traveler,0.0,100.0
+1589,Colonel Reyel,0.0,100.0
+1590,Deftones,0.0,100.0
+1591,PlayaPhonk,0.0,100.0
+1592,Silver,0.0,100.0
+1593,Godsmack,0.0,100.0
+1594,The Stone Foxes,0.0,100.0
+1595,DOPE LEMON,0.0,100.0
+1596,Left Lane Cruiser,0.0,100.0
+1597,The Mellomen,0.0,100.0
+1598,Joni Mitchell,0.0,100.0
+1599,DJ Khalil,0.0,100.0
+1600,The Blasters,0.0,100.0
+1601,Miles Davis Quintet,0.0,100.0
+1602,FrankJavCee,0.0,100.0
+1603,Jonas Brothers,0.0,100.0
+1604,DIIV,0.0,100.0
+1605,George Strait,0.0,100.0
+1606,MOTEL CLUB,0.0,100.0
+1607,Lena Horne,0.0,100.0
+1608,Carolina Liar,0.0,100.0
+1609,Royal Orchestra,0.0,100.0
+1610,Kakkmaddafakka,0.0,100.0
+1611,Shigeru Nagata,0.0,100.0
+1612,The Outatime Orchestra,0.0,100.0
+1613,Pomme,0.0,100.0
+1614,"The Broadway Singers,Choir & Orchestra",0.0,100.0
+1615,French Kicks,0.0,100.0
+1616,Rob Simonsen,0.0,100.0
+1617,Still Corners,0.0,100.0
+1618,The Virgins,0.0,100.0
+1619,Gogglebox,0.0,100.0
+1620,All Them Witches,0.0,100.0
+1621,The Charlatans,0.0,100.0
+1622,Abe Parker,0.0,100.0
+1623,Carpenters,0.0,100.0
+1624,Rob Zombie,0.0,100.0
+1625,Kungs,0.0,100.0
+1626,Shinedown,0.0,100.0
+1627,Tiffany,0.0,100.0
+1628,Mallrat,0.0,100.0
+1629,Beverly Hills Cop,0.0,100.0
+1630,Polo & Pan,0.0,100.0
+1631,White Town,0.0,100.0
+1632,MNKYBSNSS,0.0,100.0
+1633,FM-84,0.0,100.0
+1634,Kula Shaker,0.0,100.0
+1635,The Zombies,0.0,100.0
+1636,Tito Rojas,0.0,100.0
+1637,P!nk,0.0,100.0
+1638,PROM,0.0,100.0
+1639,The Marvelettes,0.0,100.0
+1640,Loverboy,0.0,100.0
+1641,Pinkshinyultrablast,0.0,100.0
+1642,The Sounds,0.0,100.0
+1643,Pete Townshend,0.0,100.0
+1644,Death,0.0,100.0
+1645,t.A.T.u.,0.0,100.0
+1646,WizTheMc,0.0,100.0
+1647,The Red Jumpsuit Apparatus,0.0,100.0
+1648,Fifth Harmony,0.0,100.0
+1649,The Maccabees,0.0,100.0
+1650,Gerry Rafferty,0.0,100.0
+1651,Attom,0.0,100.0
+1652,Carolina Gaitán - La Gaita,0.0,100.0
+1653,Stupeflip,0.0,100.0
+1654,Ed Sheeran,0.0,100.0
+1655,Reptar,0.0,100.0
+1656,Mcd Sprite,0.0,100.0
+1657,The The,0.0,100.0
+1658,Midtown,0.0,100.0
+1659,MC Solaar,0.0,100.0
+1660,Everlast,0.0,100.0
+1661,Giraffage,0.0,100.0
+1662,Otis,0.0,100.0
+1663,Serene,0.0,100.0
+1664,Supertaste,0.0,100.0
+1665,Selena Gomez & The Scene,0.0,100.0
+1666,Jane's Addiction,0.0,100.0
+1667,Rick James,0.0,100.0
+1668,Noir Désir,0.0,100.0
+1669,Bleachers,0.0,100.0
+1670,Slow Pulp,0.0,100.0
+1671,Small Black,0.0,100.0
+1672,Elbow,0.0,100.0
+1673,The Soundtrack Of Our Lives,0.0,100.0
+1674,Wild Cub,0.0,100.0
+1675,Finger Eleven,0.0,100.0
+1676,Shiny Toy Guns,0.0,100.0
+1677,Danzig,0.0,100.0
+1678,Hannah Montana,0.0,100.0
+1679,Madeleine Peyroux,0.0,100.0
+1680,Whethan,0.0,100.0
+1681,Eddy Arnold,0.0,100.0
+1682,The Airborne Toxic Event,0.0,100.0
+1683,The Spencer Davis Group,0.0,100.0
+1684,Paul Engemann,0.0,100.0
+1685,Young Artists For Haiti,0.0,100.0
+1686,Looking Glass,0.0,100.0
+1687,Emma Stone,0.0,100.0
+1688,Kendji Girac,0.0,100.0
+1689,Sevendust,0.0,100.0
+1690,Massive Attack,0.0,100.0
+1691,Van Morrison,0.0,100.0
+1692,Buffalo Killers,0.0,100.0
+1693,Chicago,0.0,100.0
+1694,Bear Hands,0.0,100.0
+1695,Neil Young,0.0,100.0
+1696,Rauw Alejandro,0.0,100.0
+1697,Will Smith,0.0,100.0
+1698,Nickelback,0.0,100.0
+1699,CSS,0.0,100.0
+1700,Koxie,0.0,100.0
+1701,Super Simple Songs,0.0,100.0
+1702,The Kills,0.0,100.0
+1703,GIGI D'AGOSTINO,0.0,100.0
+1704,Alastair Lane,0.0,100.0
+1705,High School Musical Cast,0.0,100.0
+1706,Wild Ones,0.0,100.0
+1707,Iggy Pop,0.0,100.0
+1708,Minutemen,0.0,100.0
+1709,Cher,0.0,100.0
+1710,Vendredi sur Mer,0.0,100.0
+1711,Doves,0.0,100.0
+1712,Coheed and Cambria,0.0,100.0
+1713,Biffy Clyro,0.0,100.0
+1714,Gilligan Moss,0.0,100.0
+1715,Elefant,0.0,100.0
+1716,Forrest Frank,0.0,100.0
+1717,Stereophonics,0.0,100.0
+1718,The Jam,0.0,100.0
+1719,Jagwar Ma,0.0,100.0
+1720,Robbers On High Street,0.0,100.0
+1721,mikeeysmind,0.0,100.0
+1722,Anberlin,0.0,100.0
+1723,Hanumankind,0.0,100.0
+1724,J. Cole,0.0,100.0
+1725,Lane 8,0.0,100.0
+1726,Teriyaki Boyz,0.0,100.0
+1727,The Stills,0.0,100.0
+1728,BigXthaPlug,0.0,100.0
+1729,DJ Jazzy Jeff & The Fresh Prince,0.0,100.0
+1730,Kajagoogoo,0.0,100.0
+1731,Wallows,0.0,100.0
+1732,Disney,0.0,100.0
+1733,Macy Gray,0.0,100.0
+1734,The Drums,0.0,100.0
+1735,Kishi Bashi,0.0,100.0
+1736,Kite,0.0,100.0
+1737,Surfer Blood,0.0,100.0
+1738,In The Valley Below,0.0,100.0
+1739,Jed Palmer,0.0,100.0
+1740,Meat Loaf,0.0,100.0
+1741,Mouton Noir,0.0,100.0
+1742,Night Tapes,0.0,100.0
+1743,Philip Bailey,0.0,100.0
+1744,Stiff Little Fingers,0.0,100.0
+1745,Jaden,0.0,100.0
+1746,RIDSA,0.0,100.0
+1747,The Mary Onettes,0.0,100.0
+1748,Cuff the Duke,0.0,100.0
+1749,Jessica Darrow,0.0,100.0
+1750,Spacehog,0.0,100.0
+1751,Teddybears,0.0,100.0
+1752,The Black Ghosts,0.0,100.0
+1753,almost monday,0.0,100.0
+1754,The Game,0.0,100.0
+1755,John C. Williams,0.0,100.0
+1756,Johnny Thunders & The Heartbreakers,0.0,100.0
+1757,The Greg Kihn Band,0.0,100.0
+1758,Oliver,0.0,100.0
+1759,Pixel Grip,0.0,100.0
+1760,Thrice,0.0,100.0
+1761,Kowloon,0.0,100.0
+1762,+44,0.0,100.0
+1763,L7,0.0,100.0
+1764,Men At Work,0.0,100.0
+1765,The Whip,0.0,100.0
+1766,a vow,0.0,100.0
+1767,Agent Orange,0.0,100.0
+1768,Regina Spektor,0.0,100.0
+1769,Shocking Blue,0.0,100.0
+1770,Sidney Bechet,0.0,100.0
+1771,Bad Company,0.0,100.0
+1772,Edward Sharpe & The Magnetic Zeros,0.0,100.0
+1773,The Constellations,0.0,100.0
+1774,Royel Otis,0.0,100.0
+1775,The Technicolors,0.0,100.0
+1776,Orgy,0.0,100.0
+1777,ROSÉ,0.0,100.0
+1778,Harlem Shakes,0.0,100.0
+1779,Bruce Hornsby and the Range,0.0,100.0
+1780,Blondfire,0.0,100.0
+1781,Frankie Valli,0.0,100.0
+1782,Corona,0.0,100.0
+1783,Sjowgren,0.0,100.0
+1784,All Time Low,0.0,100.0
+1785,Bad Religion,0.0,100.0
+1786,Charlotte Fever,0.0,100.0
+1787,Galantis,0.0,100.0
+1788,Elvis Costello & The Attractions,0.0,100.0
+1789,Those Dancing Days,0.0,100.0
+1790,Imogen Heap,0.0,100.0
+1791,James and the Cold Gun,0.0,100.0
+1792,Adrián Berenguer,0.0,100.0
+1793,Glenn Miller,0.0,100.0
+1794,L5,0.0,100.0
+1795,Majestic,0.0,100.0
+1796,Tennessee Ernie Ford,0.0,100.0
+1797,The Slits,0.0,100.0
+1798,BRONCHO,0.0,100.0
+1799,Circa Waves,0.0,100.0
+1800,Yeasayer,0.0,100.0
+1801,Images,0.0,100.0
+1802,Maxence Cyrin,0.0,100.0
+1803,Mickael Miro,0.0,100.0
+1804,Sly & The Family Stone,0.0,100.0
+1805,Superbus,0.0,100.0
+1806,Jordan Smith,0.0,100.0
+1807,Minor Threat,0.0,100.0
+1808,Warren Zevon,0.0,100.0
+1809,Ra Ra Riot,0.0,100.0
+1810,Fujiya & Miyagi,0.0,100.0
+1811,NZCA LINES,0.0,100.0
+1812,Cardi B,0.0,100.0
+1813,Pavement,0.0,100.0
+1814,Pop Smoke,0.0,100.0
+1815,Woodkid,0.0,100.0
+1816,Father John Misty,0.0,100.0
+1817,The Voidz,0.0,100.0
+1818,Travis,0.0,100.0
+1819,Jack Bartman,0.0,100.0
+1820,THE JON JOHNS,0.0,100.0
+1821,The Fall of Troy,0.0,100.0
+1822,Artemas,0.0,100.0
+1823,Goldroom,0.0,100.0
+1824,Moon Taxi,0.0,100.0
+1825,KONGOS,0.0,100.0
+1826,A$AP Rocky,0.0,100.0
+1827,Christina Aguilera,0.0,100.0
+1828,No Doubt,0.0,100.0
+1829,Broder Daniel,0.0,100.0
+1830,The Knife,0.0,100.0
+1831,Demob Happy,0.0,100.0
+1832,Das Mörtal,0.0,100.0
+1833,Feu! Chatterton,0.0,100.0
+1834,Mareux,0.0,100.0
+1835,Midnight Juggernauts,0.0,100.0
+1836,Rival Sons,0.0,100.0
+1837,The Sunshine Underground,0.0,100.0
+1838,Collectif Métissé,0.0,100.0
+1839,Maxine Nightingale,0.0,100.0
+1840,Robbie Williams,0.0,100.0
+1841,"The Boston College ""Screaming Eagles"" Marching Band",0.0,100.0
+1842,Bananarama,0.0,100.0
+1843,Bonjr,0.0,100.0
+1844,Summer Heart,0.0,100.0
+1845,Tone-Loc,0.0,100.0
+1846,Lisa Hannigan,0.0,100.0
+1847,Emile Mosseri,0.0,100.0
+1848,The Interrupters,0.0,100.0
+1849,lucidbeatz,0.0,100.0
+1850,Alter Bridge,0.0,100.0
+1851,Dick Dale & His Del-Tones,0.0,100.0
+1852,Jackson Browne,0.0,100.0
+1853,The Supremes,0.0,100.0
+1854,Tonic,0.0,100.0
+1855,Indochine,0.0,100.0
+1856,EKKSTACY,0.0,100.0
+1857,Sam Sauvage,0.0,100.0
+1858,The Horrors,0.0,100.0
+1859,Alexandre Desplat,0.0,100.0
+1860,Edwin Starr,0.0,100.0
+1861,Jean-Michel Jarre,0.0,100.0
+1862,Morgan Delt,0.0,100.0
+1863,Presque Oui,0.0,100.0
+1864,The Pussycat Dolls,0.0,100.0
+1865,Wolf Parade,0.0,100.0
+1866,Disasterpeace,0.0,100.0
+1867,The Anthems,0.0,100.0
+1868,Cafuné,0.0,100.0
+1869,Milburn,0.0,100.0
+1870,The Mighty Mighty Bosstones,0.0,100.0
+1871,R. Missing,0.0,100.0
+1872,Zooey Deschanel,0.0,100.0
+1873,Menomena,0.0,100.0
+1874,Sidewalk Prophets,0.0,100.0
+1875,Clive Tanaka y su orquesta,0.0,100.0
+1876,Fugazi,0.0,100.0
+1877,Oliver Tree,0.0,100.0
+1878,Tom Tom Club,0.0,100.0
+1879,Mckyyy,0.0,100.0
+1880,Synapson,0.0,100.0
+1881,Christophe Laurent,0.0,100.0
+1882,Deee-Lite,0.0,100.0
+1883,Earshot,0.0,100.0
+1884,The 1975,0.0,100.0
+1885,A$AP Ferg,0.0,100.0
+1886,Zac Brown Band,0.0,100.0
+1887,autoKratz,0.0,100.0
+1888,Duffy,0.0,100.0
+1889,Fetty Wap,0.0,100.0
+1890,Gloria Gaynor,0.0,100.0
+1891,Marco Beltrami,0.0,100.0
+1892,Nappy Roots,0.0,100.0
+1893,The O'Jays,0.0,100.0
+1894,Véronique Sanson,0.0,100.0
+1895,¥$,0.0,100.0
+1896,Chris Brown,0.0,100.0
+1897,Hole,0.0,100.0
+1898,Requin Chagrin,0.0,100.0
+1899,Paul Speer,0.0,100.0
+1900,Gesaffelstein,0.0,100.0
+1901,Todd Rundgren,0.0,100.0
+1902,TOMMYANDMARY,0.0,100.0
+1903,The Presets,0.0,100.0
+1904,Wilco,0.0,100.0
+1905,Bob & Earl,0.0,100.0
+1906,Soprano,0.0,100.0
+1907,INTERWORLD,0.0,100.0
+1908,Jack White,0.0,100.0
+1909,Lansdowne,0.0,100.0
+1910,Gibran Alcocer,0.0,100.0
+1911,Martha Reeves & The Vandellas,0.0,100.0
+1912,Quincy Jones,0.0,100.0
+1913,The Irish Rovers,0.0,100.0
+1914,We The Kings,0.0,100.0
+1915,Brand New,0.0,100.0
+1916,Dirty Pretty Things,0.0,100.0
+1917,The Faint,0.0,100.0
+1918,Travis Scott,0.0,100.0
+1919,Hollerado,0.0,100.0
+1920,Luc Allieres,0.0,100.0
+1921,Said The Whale,0.0,100.0
+1922,The Futureheads,0.0,100.0
+1923,4 Non Blondes,0.0,100.0
+1924,Leon Thomas,0.0,100.0
+1925,MEG MYERS,0.0,100.0
+1926,Monty Gorman,0.0,100.0
+1927,Spin Doctors,0.0,100.0
+1928,The Beta Band,0.0,100.0
+1929,Thomas Kahn,0.0,100.0
+1930,Middle Class Rut,0.0,100.0
+1931,Faces,0.0,100.0
+1932,The Runaways,0.0,100.0
+1933,Portwave,0.0,100.0
+1934,Sub Urban,0.0,100.0
+1935,Sure Sure,0.0,100.0
+1936,Eric Johnson,0.0,100.0
+1937,Far East Movement,0.0,100.0
+1938,Hendy,0.0,100.0
+1939,Stealers Wheel,0.0,100.0
+1940,Tove Lo,0.0,100.0
+1941,Young Money,0.0,100.0
+1942,Hollywood Undead,0.0,100.0
+1943,A Day To Remember,0.0,100.0
+1944,Run River North,0.0,100.0
+1945,Lil Baby,0.0,100.0
+1946,Christophe Willem,0.0,100.0
+1947,New Young Pony Club,0.0,100.0
+1948,The Rezillos,0.0,100.0
+1949,adore,0.0,100.0
+1950,Asia,0.0,100.0
+1951,Baby Keem,0.0,100.0
+1952,Four Tops,0.0,100.0
+1953,Lagwagon,0.0,100.0
+1954,Focus,0.0,100.0
+1955,Architects,0.0,100.0
+1956,bbno$,0.0,100.0
+1957,Lil Nas X,0.0,100.0
+1958,Pretty Lights,0.0,100.0
+1959,Sunshine Boysclub,0.0,100.0
+1960,The Corrs,0.0,100.0
+1961,Frankie Goes To Hollywood,0.0,100.0
+1962,Grits,0.0,100.0
+1963,Meek Mill,0.0,100.0
+1964,Vanessa Carlton,0.0,100.0
+1965,Whitney Houston,0.0,100.0
+1966,Shakey Graves,0.0,100.0
+1967,Pulp,0.0,100.0
+1968,The Bonnevilles,0.0,100.0
+1969,Alizée,0.0,100.0
+1970,Burna Boy,0.0,100.0
+1971,Mint Royale,0.0,100.0
+1972,The Verve Pipe,0.0,100.0
+1973,Chicky Milky,0.0,100.0
+1974,Blue Swede,0.0,100.0
+1975,Hot Snakes,0.0,100.0
+1976,Jessie J,0.0,100.0
+1977,"Joe ""Bean"" Esposito",0.0,100.0
+1978,Ram Jam,0.0,100.0
+1979,The Math Club,0.0,100.0
+1980,The Roots,0.0,100.0
+1981,BowAsWell,0.0,100.0
+1982,City Calm Down,0.0,100.0
+1983,Darius Rucker,0.0,100.0
+1984,The Automatic,0.0,100.0
+1985,Paola,0.0,100.0
+1986,Leon Redbone,0.0,100.0
+1987,Cascada,0.0,100.0
+1988,Lifehouse,0.0,100.0
+1989,Marty Robbins,0.0,100.0
+1990,Plastic Bertrand,0.0,100.0
+1991,Shy'm,0.0,100.0
+1992,The Fray,0.0,100.0
+1993,The Submarines,0.0,100.0
+1994,Candlebox,0.0,100.0
+1995,CUTS,0.0,100.0
+1996,Pearly Drops,0.0,100.0
+1997,Adolescents,0.0,100.0
+1998,Canardo,0.0,100.0
+1999,Ekkah,0.0,100.0
+2000,Psychedelic Porn Crumpets,0.0,100.0
+2001,The Wanted,0.0,100.0
+2002,Tim Cappello,0.0,100.0
+2003,C2C,0.0,100.0
+2004,Computer Magic,0.0,100.0
+2005,JVKE,0.0,100.0
+2006,SEGA SOUND TEAM,0.0,100.0
+2007,Blippi,0.0,100.0
+2008,Vertical Horizon,0.0,100.0
+2009,Éric Serra,0.0,100.0
+2010,Eartha Kitt,0.0,100.0
+2011,Antonin,0.0,100.0
+2012,Iggy Azalea,0.0,100.0
+2013,Manfred Mann's Earth Band,0.0,100.0
+2014,Shyan Selah,0.0,100.0
+2015,Skip the Use,0.0,100.0
+2016,Smallpools,0.0,100.0
+2017,The Jesus and Mary Chain,0.0,100.0
+2018,Wilson Pickett,0.0,100.0
+2019,Architecture In Helsinki,0.0,100.0
+2020,HEALTH,0.0,100.0
+2021,HONEYMOAN,0.0,100.0
+2022,Instupendo,0.0,100.0
+2023,The Band,0.0,100.0
+2024,Wet Leg,0.0,100.0
+2025,Zachariehs,0.0,100.0
+2026,Dan Croll,0.0,100.0
+2027,Foxwarren,0.0,100.0
+2028,Frizk,0.0,100.0
+2029,Teeel,0.0,100.0
+2030,Amine,0.0,100.0
+2031,Lindsey Buckingham,0.0,100.0
+2032,One Direction,0.0,100.0
+2033,Pianistec,0.0,100.0
+2034,João Selva,0.0,100.0
+2035,The Clause,0.0,100.0
+2036,Yo-Yo Ma,0.0,100.0
+2037,Ocean Colour Scene,0.0,100.0
+2038,The Buttertones,0.0,100.0
+2039,Dido,0.0,100.0
+2040,Gene Wilder,0.0,100.0
+2041,Iyaz,0.0,100.0
+2042,Joe Jackson,0.0,100.0
+2043,Sheppard,0.0,100.0
+2044,Zeds Dead,0.0,100.0
+2045,Bayonne,0.0,100.0
+2046,Steppenwolf,0.0,100.0
+2047,The Jungle Giants,0.0,100.0
+2048,The Peach Kings,0.0,100.0
+2049,Voxtrot,0.0,100.0
+2050,The Duke Spirit,0.0,100.0
+2051,Andrew Bird,0.0,100.0
+2052,Local Natives,0.0,100.0
+2053,Billy Squier,0.0,100.0
+2054,Dion,0.0,100.0
+2055,George Harrison,0.0,100.0
+2056,James,0.0,100.0
+2057,Jason Mraz,0.0,100.0
+2058,Michael Sembello,0.0,100.0
+2059,Rancid,0.0,100.0
+2060,The Eternal Dreamers,0.0,100.0
+2061,Trevor Something,0.0,100.0
+2062,Young Ejecta,0.0,100.0
+2063,Young Magic,0.0,100.0
+2064,Black River Delta,0.0,100.0
+2065,Rilo Kiley,0.0,100.0
+2066,The Main Drag,0.0,100.0
+2067,Julietta,0.0,100.0
+2068,Dave,0.0,100.0
+2069,Flamingo Pier,0.0,100.0
+2070,Michel Fugain & Le Big Bazar,0.0,100.0
+2071,PARTYNEXTDOOR,0.0,100.0
+2072,Birdtalker,0.0,100.0
+2073,Declan McKenna,0.0,100.0
+2074,Aaron Smith,0.0,100.0
+2075,Bad Nerves,0.0,100.0
+2076,GRMLN,0.0,100.0
+2077,LP Giobbi,0.0,100.0
+2078,Steve Jablonsky,0.0,100.0
+2079,The Last Shadow Puppets,0.0,100.0
+2080,Vincè la petite culotte,0.0,100.0
+2081,Ima Robot,0.0,100.0
+2082,Chief Keef,0.0,100.0
+2083,Marky Mark And The Funky Bunch,0.0,100.0
+2084,Squeeze,0.0,100.0
+2085,Cookin' On 3 Burners,0.0,100.0
+2086,Gipsy Kings,0.0,100.0
+2087,Louise Attaque,0.0,100.0
+2088,Mutemath,0.0,100.0
+2089,OMC,0.0,100.0
+2090,Sheryfa Luna,0.0,100.0
+2091,Killing Joke,0.0,100.0
+2092,Lorn,0.0,100.0
+2093,Motion City Soundtrack,0.0,100.0
+2094,Touch Sensitive,0.0,100.0
+2095,Frank Mills,0.0,100.0
+2096,Gheorghe Zamfir,0.0,100.0
+2097,The Pack a.d.,0.0,100.0
+2098,Information Society,0.0,100.0
+2099,ThxSoMch,0.0,100.0
+2100,Yellow Ostrich,0.0,100.0
+2101,Akon,0.0,100.0
+2102,Broadcast 2000,0.0,100.0
+2103,DJ Khaled,0.0,100.0
+2104,Ice Cube,0.0,100.0
+2105,Jefferson Starship,0.0,100.0
+2106,Ratt,0.0,100.0
+2107,Stuck in the Sound,0.0,100.0
+2108,Starsailor,0.0,100.0
+2109,The Chevin,0.0,100.0
+2110,Joy Zipper,0.0,100.0
+2111,The Juan Maclean,0.0,100.0
+2112,Casey Edwards,0.0,100.0
+2113,Chet Faker,0.0,100.0
+2114,Harald Kloser,0.0,100.0
+2115,The Polyphonic Spree,0.0,100.0
+2116,Mozart Opera Rock,0.0,100.0
+2117,Black Pistol Fire,0.0,100.0
+2118,Pop Levi,0.0,100.0
+2119,Exhibition,0.0,100.0
+2120,The Go! Team,0.0,100.0
+2121,The Messenger Birds,0.0,100.0
+2122,What So Not,0.0,100.0
+2123,Born Ruffians,0.0,100.0
+2124,Mounties,0.0,100.0
+2125,Orelsan,0.0,100.0
+2126,The Ocean Blue,0.0,100.0
+2127,bob hund,0.0,100.0
+2128,Gracie Abrams,0.0,100.0
+2129,Mary J. Blige,0.0,100.0
+2130,Alanis Morissette,0.0,100.0
+2131,The Dead 60s,0.0,100.0
+2132,The Fine Arts Showcase,0.0,100.0
+2133,Zoot Woman,0.0,100.0
+2134,The Rasmus,0.0,100.0
+2135,Ava Max,0.0,100.0
+2136,Enrique Iglesias,0.0,100.0
+2137,Keep Shelly In Athens,0.0,100.0
+2138,The Backseat Lovers,0.0,100.0
+2139,The Chain Gang Of 1974,0.0,100.0
+2140,Daniel Powter,0.0,100.0
+2141,Darwin Deez,0.0,100.0
+2142,Fatal Bazooka,0.0,100.0
+2143,Mini Mansions,0.0,100.0
+2144,Xavier Polycarpe,0.0,100.0
+2145,benches,0.0,100.0
+2146,The J. Geils Band,0.0,100.0
+2147,CHAPPO,0.0,100.0
+2148,Baby Yoda,0.0,100.0
+2149,Nicholas Hooper,0.0,100.0
+2150,Skrillex,0.0,100.0
+2151,The Colourist,0.0,100.0
+2152,Breakbot,0.0,100.0
+2153,Faith No More,0.0,100.0
+2154,Marilyn Manson,0.0,100.0
+2155,The Sugarhill Gang,0.0,100.0
+2156,Dr. Dog,0.0,100.0
+2157,MC5,0.0,100.0
+2158,The Broken West,0.0,100.0
+2159,Josh Ritter,0.0,100.0
+2160,Babyshambles,0.0,100.0
+2161,Panama,0.0,100.0
+2162,RAC,0.0,100.0
+2163,Nation of Language,0.0,100.0
+2164,Traveling Wilburys,0.0,100.0
+2165,Christophe Maé,0.0,100.0
+2166,Damian Marley,0.0,100.0
+2167,Fruit Bats,0.0,100.0
+2168,Maritime,0.0,100.0
+2169,Pet Lions,0.0,100.0
+2170,Sunbears!,0.0,100.0
+2171,The Love Language,0.0,100.0
+2172,Fort Lean,0.0,100.0
+2173,Des Rocs,0.0,100.0
+2174,Milky Chance,0.0,100.0
+2175,The Flowerpot Men,0.0,100.0
+2176,The Paper Kites,0.0,100.0
+2177,White Reaper,0.0,100.0
+2178,Free Energy,0.0,100.0
+2179,Rock 'n' Roll Soldiers,0.0,100.0
+2180,Best Coast,0.0,100.0
+2181,Lil Yachty,0.0,100.0
+2182,Aqueduct,0.0,100.0
+2183,Danger Mouse,0.0,100.0
+2184,Sylvan Esso,0.0,100.0
+2185,The Embassy,0.0,100.0
+2186,Ash Grunwald,0.0,100.0
+2187,Eyes Lips Eyes,0.0,100.0
+2188,Shirley Bassey,0.0,100.0
+2189,Nico Vega,0.0,100.0
+2190,Phantom Planet,0.0,100.0
+2191,Electro Deluxe,0.0,100.0
+2192,Japandroids,0.0,100.0
+2193,Yukon Blonde,0.0,100.0
+2194,Antoine Dodson,0.0,100.0
+2195,Pony Pony Run Run,0.0,100.0
+2196,Snoop Dogg,0.0,100.0
+2197,Atreyu,0.0,100.0
+2198,Britney Spears,0.0,100.0
+2199,Black Marble,0.0,100.0
+2200,Minus the Bear,0.0,100.0
+2201,American Princes,0.0,100.0
+2202,Chris Stapleton,0.0,100.0
+2203,Analog Rebellion,0.0,100.0
+2204,Quiet Hounds,0.0,100.0
+2205,YALL,0.0,100.0
+2206,Nostalghia,0.0,100.0
+2207,JUVENILE,0.0,100.0

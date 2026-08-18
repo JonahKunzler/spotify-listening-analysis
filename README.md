@@ -121,20 +121,7 @@ out-of-the-box aggregate charts):
    independent of view filters) and new-artist discovery trend
    (`new_artists_by_month.csv`).
 
-## Resume bullet draft
 
-**Personal Spotify Listening Behavior Analysis** | Python, Pandas, SQL,
-SQLite, SciPy, Tableau
-- Parsed and normalized 33.7K streaming events plus library/playlist data
-  from raw Spotify GDPR-export JSON into a relational SQLite schema,
-  documenting null-handling and deduplication decisions
-- Segmented plays into swipe/skip/engaged tiers and used a chi-square test
-  to show library-saved tracks are engaged with (played ≥30s) at nearly 3x
-  the rate of non-saved tracks (29.9% vs. 11.4%, p ≈ 1.3×10⁻²⁴⁰, Cramér's V
-  = 0.18), while finding no significant weekday-vs-weekend effect
-- Built a 4-page Tableau dashboard with parameter-driven metric toggles and
-  LOD-based artist concentration analysis, sourced from exported derived
-  datasets so every chart traces back to a named SQL query
 
 ## Limitations
 
